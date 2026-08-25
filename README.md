@@ -1,4 +1,4 @@
-# NMPA Commit 修改工具
+# 医疗器械-电子记录维护平台
 
 针对 NMPA 合规场景的 Git commit 历史修改工具，提供**可视化界面**，支持自定义修改 commit 的**时间、作者（name/email）、提交信息（message）**。
 

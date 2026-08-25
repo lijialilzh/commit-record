@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 """
-NMPA Commit 修改工具 - 可视化界面后端
+医疗器械-电子记录维护平台 - 可视化界面后端
 功能：
 1. 加载 commits.json（每行一条 JSON）
 2. 可视化编辑：时间 / name / email / message

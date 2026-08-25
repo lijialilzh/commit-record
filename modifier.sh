@@ -1,5 +1,5 @@
 #!/bin/sh
-# NMPA Commit 修改工具 - Git 仓库导出/导入脚本
+# 医疗器械-电子记录维护平台 - Git 仓库导出/导入脚本
 # 用法:
 #   bash modifier.sh export  <仓库路径>
 #   bash modifier.sh modify  <仓库路径> <json文件>
