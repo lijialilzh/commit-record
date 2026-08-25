@@ -25,11 +25,17 @@ MODIFIER_SH = os.path.join(BASE_DIR, "modifier.sh")
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 64 * 1024 * 1024  # 64MB
-app.secret_key = "nmpa-commit-tool-secret-key-2026"  # session 签名密钥
+# session 签名密钥：可通过环境变量 SECRET_KEY 覆盖
+app.secret_key = os.environ.get("SECRET_KEY", "nmpa-commit-tool-secret-key-2026")
 
-# 写死的登录账号密码
-LOGIN_USER = "master"
-LOGIN_PASSWORD = "Tuixiang2026"
+# 登录账号密码：可通过环境变量覆盖，默认写死
+LOGIN_USER = os.environ.get("LOGIN_USER", "master")
+LOGIN_PASSWORD = os.environ.get("LOGIN_PASSWORD", "Tuixiang2026")
+
+# 监听地址与端口：可通过环境变量覆盖
+# HOST 默认 0.0.0.0，允许通过服务器 IP 访问；本机调试可设 127.0.0.1
+HOST = os.environ.get("HOST", "0.0.0.0")
+PORT = int(os.environ.get("PORT", "5001"))
 
 
 # ================== 登录认证 ==================
@@ -939,4 +945,4 @@ def api_git_push():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5001, debug=False)
+    app.run(host=HOST, port=PORT, debug=False)

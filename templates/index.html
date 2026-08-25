@@ -411,14 +411,6 @@
           <input type="text" id="msgSuffix" placeholder="" />
         </div>
       </div>
-      <div class="section-title" style="margin-top:12px">查找替换（支持正则）</div>
-      <div id="replacements"></div>
-      <button class="btn" id="addReplacement">+ 添加替换规则</button>
-
-      <div class="section-title">删除包含以下内容的行（正则）</div>
-      <div id="removeLines"></div>
-      <button class="btn" id="addRemoveLine">+ 添加删除行规则</button>
-
       <div class="section-title" style="margin-top:14px">🗓 根据时间自动生成 Message（TXZQ 清单）</div>
       <div class="switch" style="margin-bottom:10px">
         <input type="checkbox" id="txzqEnabled" />
@@ -1120,56 +1112,13 @@
       return m ? m[1] + "T" + m[2] : "";
     }
 
-    // ---------- 规则 UI ----------
-    function addReplacementRow(pattern = "", replacement = "", regex = false) {
-      const div = document.createElement("div");
-      div.className = "rule-row";
-      div.innerHTML = `
-        <input type="text" class="rep-pattern" placeholder="查找内容（支持正则）" value="${esc(pattern)}" />
-        <input type="text" class="rep-replacement" placeholder="替换为" value="${esc(replacement)}" />
-        <label class="switch" style="flex-shrink:0">
-          <input type="checkbox" class="rep-regex" ${regex ? "checked" : ""} />
-          <span class="track"></span><span style="font-size:12px">正则</span>
-        </label>
-        <button class="btn danger rep-del">✕</button>`;
-      div.querySelector(".rep-del").onclick = () => div.remove();
-      $("replacements").appendChild(div);
-    }
-    function addRemoveLineRow(pattern = "") {
-      const div = document.createElement("div");
-      div.className = "rule-row";
-      div.innerHTML = `
-        <input type="text" class="rm-pattern" placeholder="匹配该内容的行将被删除（正则）" value="${esc(pattern)}" />
-        <button class="btn danger rm-del">✕</button>`;
-      div.querySelector(".rm-del").onclick = () => div.remove();
-      $("removeLines").appendChild(div);
-    }
-
-    $("addReplacement").onclick = () => addReplacementRow();
-    $("addRemoveLine").onclick = () => addRemoveLineRow();
-
     // TXZQ 清单开关联动
     $("txzqEnabled").addEventListener("change", () => {
       $("txzqArea").classList.toggle("hidden", !$("txzqEnabled").checked);
     });
 
-    // 预置常用清洗规则
-    addReplacementRow("See merge request omni-deploy/releases!\\d+", "", true);
-    addReplacementRow("Merge branch '[^']*' into '[^']*'", "", true);
-    addReplacementRow("fix TH-\\d+", "", true);
-    addRemoveLineRow("See merge request");
-    addRemoveLineRow("Merge branch");
-
     // ---------- 应用规则 ----------
     $("applyBtn").onclick = async () => {
-      const replacements = [...document.querySelectorAll("#replacements .rule-row")].map(r => ({
-        pattern: r.querySelector(".rep-pattern").value,
-        replacement: r.querySelector(".rep-replacement").value,
-        regex: r.querySelector(".rep-regex").checked
-      }));
-      const removeLines = [...document.querySelectorAll("#removeLines .rule-row")].map(r =>
-        r.querySelector(".rm-pattern").value
-      );
       const rules = {
         time: {
           enabled: $("timeEnabled").checked,
@@ -1185,9 +1134,7 @@
         message: {
           enabled: $("msgEnabled").checked,
           prefix: $("msgPrefix").value,
-          suffix: $("msgSuffix").value,
-          replacements,
-          remove_lines: removeLines
+          suffix: $("msgSuffix").value
         },
         txzq: {
           enabled: $("txzqEnabled").checked,

@@ -1,0 +1,14 @@
+services:
+  commit-record:
+    build: .
+    image: commit-record:latest
+    container_name: commit-record
+    ports:
+      - "${PORT:-5001}:5001"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=5001
+      - LOGIN_USER=${LOGIN_USER:-master}
+      - LOGIN_PASSWORD=${LOGIN_PASSWORD:-Tuixiang2026}
+      - SECRET_KEY=${SECRET_KEY:-nmpa-commit-tool-secret-key-2026}
+    restart: unless-stopped
