@@ -1,0 +1,408 @@
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 18:23:52+08:00", "id": "211a30130a60464c206cd532ec8f6d782a7e2c5c", "message": "更改message"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 17:33:13+08:00", "id": "15f550d4197f7e60584b525f583b46c6103618dc", "message": "测试是否成功"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 16:42:34+08:00", "id": "ede653f38248acc3d243ab9a022f9dfc03c2c117", "message": "测试测试"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 15:51:55+08:00", "id": "81fcb0b564cabd4af94dc35902338fe08af4818d", "message": "chore: 更新依赖"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 15:01:15+08:00", "id": "8668cf55c5d29ea579ae894770aa5ff3f802afe6", "message": "feat: 更新tx_components，修复图像增强对比模式联动卡顿问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 14:10:36+08:00", "id": "f2f46636d47e9983f6cde78f35fe800c55a3bef1", "message": "fix: 修复 clean 脚本中 yalc 和 npm 执行失败的问题\n\nCo-authored-by: aider (deepseek/deepseek-v4-pro) <aider@aider.chat>"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 13:19:57+08:00", "id": "71d9f9ba6e027e0e25d85f752e2c35fb25e635b0", "message": "feat: 单帧序列不展示播放按钮"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 12:29:17+08:00", "id": "b5813c997d2725f8d3388374a5ca4e51b9f72af5", "message": "feat: 快捷键和操作指南"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 11:38:38+08:00", "id": "5afa5aa97633258f061340d707a2842d91c03f47", "message": "chore: 更新tx_components组件"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 10:47:59+08:00", "id": "d9edb5b5b2a2d67f4bd17bee79e6caa397d498b9", "message": "feat: 设置功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 09:57:19+08:00", "id": "38ed493b65b7935223afc1fbe61965036104730b", "message": "feat: 路由固定为txzq"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 09:06:40+08:00", "id": "ea7703e63a2c128fc925954455398cc6d919a7f9", "message": "feat: 更换sdk版本，四角信息中的方位信息严格按照ImageOrientationPatient标签来控制展示"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 08:16:01+08:00", "id": "05738c555349795b0fe3eb31a7c48c0ccbd57eab", "message": "feat: 工具栏调整"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 07:25:21+08:00", "id": "c3c8862c5571b5a374091274186063b0530b5e2b", "message": "chore: 去掉多余功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 06:34:42+08:00", "id": "18696fb23dd2728b51fe957cffc2a812d0adc0d4", "message": "feat: 增加图像增强按钮"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 05:44:03+08:00", "id": "6ef2762966b016d0d7bbdb67f1e0fe51f9249f67", "message": "修复npm和依赖"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 04:53:23+08:00", "id": "1bc8a196a863db6f2015949a1680068aea469e74", "message": "修改usermenu引用"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 04:02:44+08:00", "id": "fb23492493ce87a8960a0fbb6e3718f60e09f7a2", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 03:12:05+08:00", "id": "546c2fd17584ea7c0c56f624c184996b7b6cadde", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 02:21:25+08:00", "id": "8b1de83cb6322bd9600287c75b3f11001cc45a0e", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 01:30:46+08:00", "id": "ad4b0d04a8fb4b716440b017819a2da5586f4440", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-28 00:40:07+08:00", "id": "3bb72a25f6e0d4f75b33800a20f12caceb301275", "message": "[mod] 更新sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 23:49:27+08:00", "id": "30ae67ce411ec5da490a843e091eddc48a0215f3", "message": "[mod] 修改nginx"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 22:58:48+08:00", "id": "437fd19f3910e7cdcdfd7606afb1499ca5604c01", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 22:08:09+08:00", "id": "16aae1b6c4a8786700ff40d1540ce537c61d6237", "message": "[FIX] TH-1480"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 21:17:29+08:00", "id": "91e8f224d997c0eb06944796d631263abb95c27b", "message": "[FIX] th-1473"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 20:26:50+08:00", "id": "962801de9b7ef4d1713044a9472ceb8b32514d7c", "message": "[mod update package.json]"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 19:36:11+08:00", "id": "6698087e124926ed3abdbf9c53a23bd7292fdb69", "message": "[mod] 头颈在线版兼容"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 18:45:31+08:00", "id": "6d04c818c720a38c02e5ec069b613add1429b301", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 17:54:52+08:00", "id": "58de32271ea755c6cf0476de0ab1781a09d088a5", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 17:04:13+08:00", "id": "837cba5b7396a2fffff708fc074880bd0c410dd0", "message": "[mod] 数字键快捷键修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 16:13:34+08:00", "id": "922f835cd0f480e3df6089d6b2cb4d76032e216c", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 15:22:54+08:00", "id": "09d7cffe7b3b586a4cbb32eebde6e5f3e3e167ea", "message": "[mod] 打包修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 14:32:15+08:00", "id": "931864d5a23652e6d0d7603a0d5d5dac9896498f", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 13:41:36+08:00", "id": "677e906b2382f3419c4729f8d7adb7ff929dc83c", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 12:50:56+08:00", "id": "fe7c0612097b60a078c2a00abad2dd200a1bc6a6", "message": "[mod] 联调头颈"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 12:00:17+08:00", "id": "b0efe8a740c6de7b8a38b69bef8d5fbbf609e561", "message": "[mod] 头颈报告完成"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 11:09:38+08:00", "id": "bd05b9a4fffe58933359b46b273f67695ac0b4fe", "message": "[FIX] TH-1149"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 10:18:58+08:00", "id": "834d1e74dbba4df9b97cc2661d0b4b0d3af35a93", "message": "[mod] 报告修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 09:28:19+08:00", "id": "c721ebc25d6a0b6511b43f27a87c2e1469ddcb43", "message": "[mod] 心肌桥换成动脉瘤"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 08:37:40+08:00", "id": "8bed8e910692caa47bee7fdd6b798a467e42f097", "message": "[mod] 去掉summary"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 07:47:00+08:00", "id": "95195118fbc94cae8d2c215f08659e1f0a0c51c4", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 06:56:21+08:00", "id": "791cd99f2f7925ad852a7f16e974b3bc3efe8b44", "message": "[fix] TH-1152"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 06:05:42+08:00", "id": "c240e46bc78928d288cadc2223f62e4a8c21ed36", "message": "[FIX] TH-1151"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 05:15:02+08:00", "id": "c3b01ae1ae57b15f09a9d9d2e6a3a339380e0068", "message": "[mod] 修改主动脉产品线"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 04:24:23+08:00", "id": "28d2766d16d0800614cef0859a49a9c4f38e1756", "message": "Merge branch 'dev-NMPA-2' of ssh://code.infervision.com:2022/feteam/cta into dev-NMPA-2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 03:33:44+08:00", "id": "f776e5eef8661f643c6991c49430b0cdf56795b4", "message": "[mod] 修改主动脉产品线"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 02:43:04+08:00", "id": "58ec9d658d1a39a9da6d6b941b7caab2be826d05", "message": "Merge branch"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 01:52:25+08:00", "id": "9bf48c0ccfe1a739ee1b417777002e008a8bf37c", "message": "[mod]新用户获取快捷键bug修复"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 01:01:46+08:00", "id": "8387b05b9f702dc97847cf4236e6ae9d171a3bbd", "message": "[mod] 钙化积分报告修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-27 00:11:06+08:00", "id": "d091fc7322338a12a422d431f432cfefa9803af7", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 23:20:27+08:00", "id": "ed557d6a15dba49dcc66957a7a39e4266195ace5", "message": "Merge branch 'dev-NMPA-2' of ssh://code.infervision.com:2022/feteam/cta into dev-NMPA-2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 22:29:48+08:00", "id": "afd8dd7c8a57f30881bdfd7b23f42228d8676f3e", "message": "[mod] 修改bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 21:39:08+08:00", "id": "aac0eaaca01727a7f52651fa9119a2c3dc85e69b", "message": "[mod]删除多余console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 20:48:29+08:00", "id": "3194e3eefe3b6843ee29f79b2591334b86f1ac42", "message": "[mod]修改随访addResult逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 19:57:50+08:00", "id": "c851e8e1829dbd1eea5bcd5611a884f3133e0034", "message": "[mod] 修改钙化积分"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 19:07:10+08:00", "id": "7f7f4630485a88a4c260929603c17b90e5a8716e", "message": "[mod] 编辑页面修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 18:16:31+08:00", "id": "c67670edb88e90b3ba8060a809fd467465ef3f55", "message": "[mod]更新包修改随访逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 17:25:52+08:00", "id": "5b801ef651c03a8d1321ce63705178852fac94ad", "message": "[mod]更新包修改随访逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 16:35:13+08:00", "id": "8e293ed0f58194490f7961a7674114b4e18a9e79", "message": "[mod]解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 15:44:33+08:00", "id": "f4c2f8a3a63e6c462a3c104f5ee53bbc2f8d8063", "message": "[mod] 更新package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 14:53:54+08:00", "id": "e9f4ccdcda95f99f39f0d667478621826ccd1d1a", "message": "[mod] 退出登录修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 14:03:15+08:00", "id": "1ea5a52a72b2b796c18be052df9f537856b28cd5", "message": "[mod]更新包"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 13:12:35+08:00", "id": "d913d4994d8978d66cb6d365424c3fdc24a7e0fe", "message": "[mod]更新包"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 12:21:56+08:00", "id": "a743aec94d2d0c2302899385ad7561bd2873a1dc", "message": "[mod]更新包 修复dsa bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 11:31:17+08:00", "id": "8cb8824bc5c51bdc400c24127b3447280eaabc5a", "message": "[mod]更新包 修复dsa bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 10:40:37+08:00", "id": "5d118c10cec42457eb4d5627cc9cf18961eeef70", "message": "[mod]临时提交"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 09:49:58+08:00", "id": "9dfef17505f3a4208b60526e167cd82becb5eea8", "message": "[mod] upudate package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 08:59:19+08:00", "id": "c4b4564639783cafc8a62c46d181c127087dd222", "message": "[mod] nginx配置"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 08:08:39+08:00", "id": "2ff9849346f4b1a9e3c09446e7bddf7d20e600d9", "message": "[mod] parsedcp"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 07:18:00+08:00", "id": "2f86a2ce242609aa00c4bb94921d6c18c76b4dd6", "message": "[mod] 修改返回路径"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 06:27:21+08:00", "id": "49ec23184e150ed5b94e3da9466e2c11d3add498", "message": "[mod] 联调修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 05:36:41+08:00", "id": "a604a881074b8c95e71295cc11ba7a3e0800b353", "message": "Merge branch 'dev-NMPA-2' of ssh://code.infervision.com:2022/feteam/cta into dev-NMPA-2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 04:46:02+08:00", "id": "e8befa07e335a5e6b01dbb83cbbebe1eb2e9514d", "message": "[mod] 主动脉添加key"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 03:55:23+08:00", "id": "7ac078516f78f767e336e23ae17f8c7513b00aba", "message": "fixed:冠脉随访取seriesInstanceUID逻辑修改为viewport"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 03:04:43+08:00", "id": "7de8003829c355b7c755e28d83472179d212ceb2", "message": "[mod] 注册版图文报告修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 02:14:04+08:00", "id": "768b8f418639085587e8851fca28841ad1702971", "message": "[mod] 冠脉注册版报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 01:23:25+08:00", "id": "3e4683ad8f48e49514b3fbddc4e8701a360d3244", "message": "[mod] 影像结果修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-26 00:32:45+08:00", "id": "250d5462adfa1b941496932c4d0194814694199b", "message": "[mod] 中线编辑页面修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 23:42:06+08:00", "id": "8191a80fddd41ea8d7964be08d127fbfc60e9ed8", "message": "[mod] dsa,主动脉cta不需要列表"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 22:51:27+08:00", "id": "d8c95d141b0e273887382d1e0b9ae63b73c8380c", "message": "[mod] resultType获取"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 22:00:47+08:00", "id": "d371fe6c3778fce5f8e59e1576711cf3fa62e7b2", "message": "Merge branch 'dev-NMPA-2' of ssh://code.infervision.com:2022/feteam/cta into dev-NMPA-2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 21:10:08+08:00", "id": "818925e03949b200cb6f00741a9c977e7465007e", "message": "[mod] resultType获取"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 20:19:29+08:00", "id": "230ddacb2b47a18c020dd79e9509eaf4506479fb", "message": "Merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 19:28:49+08:00", "id": "9afbcc1f61055120d476b0d83c89c5718ef8e2ba", "message": "fixed:关于文案修改,随访功能开发"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 18:38:10+08:00", "id": "5714142bbf79f27391fada355007440967d57b22", "message": "[add] 钙化积分注册版报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 17:47:31+08:00", "id": "7f20c69ae977cd1dddf167e87e75a91ce4fabc4c", "message": "[MOD] 修改component分支"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 16:56:51+08:00", "id": "1c78396571950a82016e5edde4027ca9949c4e39", "message": "[add] 端口统一"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 16:06:12+08:00", "id": "93851fe4b362aceef54400fc6e8d2507015af62b", "message": "fix: 修改回胶片跳转地址"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 15:15:33+08:00", "id": "6441904f60ec5f39553ec001e3c02f98d8daf385", "message": "fix: 修改胶片跳转地址"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 14:24:54+08:00", "id": "1a23f23b902ab9ff28f9552842668ace161033bd", "message": "[mod] 更新版本"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 13:34:14+08:00", "id": "a5645d4474980acceda476d1d2c5fe85285eea86", "message": "[mod] 修改summary样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 12:43:35+08:00", "id": "6ea1c60b1fd2de3938ddb2b45759a29fe84e7362", "message": "[mod] 恢复权限"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 11:52:56+08:00", "id": "1468f03a6f78328a45e1ec42e9bf469ee9ae8559", "message": "[mod] 所有用户都能阅片"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 11:02:16+08:00", "id": "3caa05ca80c8789a72533124c83eb2e6d6e8c7c2", "message": "[MOD] 更新package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 10:11:37+08:00", "id": "3856799021fb4a5e9715243714fc1fb3253af7a8", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 09:20:58+08:00", "id": "07c3176d641f8c60a11d684109d35e294525a207", "message": "feat: 修改胶片项目端口"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 08:30:18+08:00", "id": "8ac8759a86ce39404f6382940fbebe5bce104538", "message": "Merge branch 'dev-1.3' of ssh://code.infervision.com:2022/feteam/cta into dev-1.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 07:39:39+08:00", "id": "524b8733e22991b63c9b6ee8728811a16eda145b", "message": "feat: 修改胶片项目端口"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 06:49:00+08:00", "id": "6bfb4613d15bb5a51b75223f1b9247077168471c", "message": "Merge branch 'dev-1.3' of ssh://code.infervision.com:2022/feteam/cta into dev-1.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 05:58:20+08:00", "id": "27f969729d4c26674e2e7164f00f8d21fd043bec", "message": "[mod] 编辑页面修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 05:07:41+08:00", "id": "df0ec86c165024c364927611e281313b12118125", "message": "Merge branch 'dev-1.3' of ssh://code.infervision.com:2022/feteam/cta into dev-1.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 04:17:02+08:00", "id": "e94546ca7f2d8c07a93e86690028f95767d53e15", "message": "feat: 修改胶片地址"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 03:26:22+08:00", "id": "24c3b79ad5440d71c595ea899f2f6d2ac1a94e06", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 02:35:43+08:00", "id": "9192100758ec17fe5bfbf63d4ab48786b168e727", "message": "[mod] 更新sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 01:45:04+08:00", "id": "873fc4b311e8c0e8bd12492e9c14767649a5610f", "message": "[mod] 更新sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 00:54:24+08:00", "id": "708f4240a6ea763ce7dba21edfa1b47ab0ba71c3", "message": "[mod] 更新sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-25 00:03:45+08:00", "id": "fe19f77ffe9fd3c894e03da99343be71b3dd6e5b", "message": "[ADD] 截图添加快捷键"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 23:13:06+08:00", "id": "ab75d26dca56bebae0e1c047028b15260a604d5f", "message": "[mod] 修改版本"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 22:22:26+08:00", "id": "70154bb2dec4223d3fd1107e85108433516b6f37", "message": "[MOD] 兼容竖屏血管多的情况"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 21:31:47+08:00", "id": "45a4fbf6806fb76ba38a42dfada9b5500ed4dbc5", "message": "[MOD] 兼容竖屏血管多的情况"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 20:41:08+08:00", "id": "ba7126025333f1becc7b45e369dc5168dc4cae06", "message": "[MOD] TH-826"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 19:50:28+08:00", "id": "4233114fd51c28ab9640d93176ffa43dfc7e423f", "message": "Merge branch 'dev-1.2.3' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 18:59:49+08:00", "id": "ac0cde07b1d06e2640ab53a0650c53e915272289", "message": "fix: 修复TH-826 无法手动修改CAD-RADS分级结果"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 18:09:10+08:00", "id": "c2c98a709d663d1326f52d69c36e6ae2484039e2", "message": "[mod] update package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 17:18:30+08:00", "id": "d38bc230ec1b19687380ded2699dc168a090009f", "message": "[Fix] 将打印弹框放到左侧菜单栏"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 16:27:51+08:00", "id": "32bd66eaa09678291d50ef871d24d32e71547401", "message": "[MOD] 狭窄坐标改为物理坐标"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 15:37:12+08:00", "id": "777ed948128193bbf952a40a3107db646a9efbb8", "message": "[MOD] package.json"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 14:46:33+08:00", "id": "7d4d2904679e82a641f5cff54570da92544686f6", "message": "[MOD] 更新版本"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 13:55:53+08:00", "id": "720475d989df4220d2a27244669e3e7fd6212449", "message": "[FIX] TH-786"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 13:05:14+08:00", "id": "502e531f659ea0da5134cdfa68365e78d855b4c9", "message": "[Fix] 胶片开发shift快捷键,关闭四角信息"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 12:14:35+08:00", "id": "bf008b38e19bd7c8fa6a833732d52068e7e70de4", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 11:23:55+08:00", "id": "3dbc56bc0bfbc0ff0ec0f0913ebea09a2416e244", "message": "[Fix] 修复进入胶片关闭序列区"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 10:33:16+08:00", "id": "a534fe608e8f0009503133ca5ace686635cdb809", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 09:42:37+08:00", "id": "316892c3dfafe95903ee1f56bd1048b72f8b9b8d", "message": "[MOD] 更新package-lock"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 08:51:57+08:00", "id": "69a60f5f0012678a150bfb58d6fe9436901dabf6", "message": "[Fix] 去掉console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 08:01:18+08:00", "id": "a2317e57ac4aba09e38e9d63543d81b5c85242ea", "message": "[Fix] 胶片打印按钮loading状态与图文报告一致"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 07:10:39+08:00", "id": "a88c66af23f2a40206e5c2f47911732a81e97116", "message": "[FIX] TH-773"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 06:19:59+08:00", "id": "75cf6c61ce67b020408da5ef1d99b27820be24dd", "message": "[FIX] TH-775"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 05:29:20+08:00", "id": "f59b3dec74a22df645fb69c2597f7fb14b6767da", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 04:38:41+08:00", "id": "6db24d4e194549747212bb23798521226726318a", "message": "[Fix] 胶片内禁用快捷键"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 03:48:01+08:00", "id": "36949be790589f3aefdc8e57ec0691bad6ad8d6f", "message": "[MOD] 更新package"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 02:57:22+08:00", "id": "d80eb5b81b09d536ed2c8f0b47515c236f9648e9", "message": "[Fix] 添加消息通知console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 02:06:43+08:00", "id": "26512572e499f76dcf7189aed116edc0203e1bc8", "message": "[Fix] resolve conflict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 01:16:03+08:00", "id": "ba6e5b9ef49fcdf894653de3a83f923d7d81eb15", "message": "[Fix] 去掉console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-24 00:25:24+08:00", "id": "a018c7ef3c47d976454c05fa8a3643c40356da66", "message": "[MOD] CAD-RADS"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 23:34:45+08:00", "id": "7cecd8a9da12a8a01eb6bad6505e2fe517c0063a", "message": "[mod]修复viewer重生成问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 22:44:05+08:00", "id": "0ec1b27364f866a4f338aebb2e82032e2e64e6cd", "message": "[mod]修复viewer重生成问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 21:53:26+08:00", "id": "efb3f6a8f77289a230566f129727b4fc96e0ff17", "message": "[mod]merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 21:02:47+08:00", "id": "8a6412a277594303620350ea62689a9d92c93ebc", "message": "[mod]优化性能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 20:12:07+08:00", "id": "ea096fa62da6fb4884ad076c237f84465e5c6179", "message": "[mod]修复问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 19:21:28+08:00", "id": "59a72b21b8d1fce3e1c19a73d91ddb677f5aecb9", "message": "[Fix] 胶片异步加载兼容"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 18:30:49+08:00", "id": "56b2bb97734d0bdc0cc52866a7544976b2a94c97", "message": "[Fix] resolve conflict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 17:40:09+08:00", "id": "5f4b777c7dac7759f94416d0080b21923fa748f8", "message": "[Fix] fix config"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 16:49:30+08:00", "id": "ed5f387ece34a2543ed88de4c36cbbe2615b3d47", "message": "[mod]修复优化问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 15:58:51+08:00", "id": "450735d0d233145fc77e3ebe50a237d1f0580532", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 15:08:12+08:00", "id": "9263e6ff0f8178fb676588b6300fc0681c1d4ab4", "message": "[mod]修复优化问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 14:17:32+08:00", "id": "5f850f0394e1c5c7ab95b9641b1d314ffba99fdc", "message": "[MOD] 修改切换resultType方案"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 13:26:53+08:00", "id": "6364fe05ea45da9bdbf7bca4e87d5403ab2480f5", "message": "[MOD] 支持cur文件"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 12:36:14+08:00", "id": "af95203ceead28d2dccc48cde1c07fbd61ff702e", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 11:45:34+08:00", "id": "13cf466d524e287a012b75d81845e7365d1ccaca", "message": "[MOD] 修复logo模糊"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 10:54:55+08:00", "id": "546bf1d63cd72250d35d0918faa6a4b1545d8a32", "message": "Merge branch 'dev-1.2.2' of ssh://code.infervision.com:2022/feteam/cta into dev-1.2.2"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 10:04:16+08:00", "id": "6006fd0e58dcada038ff2b24226037d3627fd760", "message": "[mod]修复VR点击问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 09:13:36+08:00", "id": "3a4e84a6b84a994542cbfb0edc6079ae9322e636", "message": "[mod] 中线编辑报错"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 08:22:57+08:00", "id": "1e8eb3bacf9b1a07cacf9167a4abc4ea03754687", "message": "merge dev-0.5"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 07:32:18+08:00", "id": "49fa30be5e11a15e24a208b1a9129ff1116f23ee", "message": "Merge branch 'dev-0.5' of ssh://code.infervision.com:2022/feteam/cta into dev-0.5"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 06:41:38+08:00", "id": "eb371147d3f8e257b93d219d9c56114874520ad1", "message": "test"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 05:50:59+08:00", "id": "f9cc026e06b22304bd7844b06b8b67af1584fc4c", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 05:00:20+08:00", "id": "11546549653c383f0e607d8d62568f945bcd7598", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 04:09:40+08:00", "id": "6e36b0f1a35e1cd57cc58a5820c475dad5e88e08", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 03:19:01+08:00", "id": "160af948be582aac4e362930153a6398367e1c2d", "message": "[mod] logo"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 02:28:22+08:00", "id": "2da6774c77926bf0865f4846c5a13468c8826130", "message": "[mod]优化"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 01:37:42+08:00", "id": "f528a573f4e2740ac081c472e88e921f886129bf", "message": "[mod]优化"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-23 00:47:03+08:00", "id": "3bf4df4fa81a31f12399a9cafb210707c6961ba6", "message": "[mod]test"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 23:56:24+08:00", "id": "0a1b13cca059a609d5229c66ac2d23bfe723f1bb", "message": "[add]新增开发分支"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 23:05:44+08:00", "id": "9c6d0a6d7b38a69e94a03dc1e51fca8c72f647fc", "message": "[MOD] 退出mpr退回体绘制"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 22:15:05+08:00", "id": "e6244e1bfbcc50451b4f69d9fad4cc08b42d729f", "message": "[mod] logo"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 21:24:26+08:00", "id": "4d52ce5c77f5f252100601328560d4b07b007f87", "message": "[Fix] 修复mpr工具切换序列状态"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 20:33:46+08:00", "id": "0e5a19d90fa9e48cefab391a6e683e1021f22f4d", "message": "Merge branch 'dev-0.5' of ssh://code.infervision.com:2022/feteam/cta into dev-0.5"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 19:43:07+08:00", "id": "5e0fd6e8ba96267b91a75350be9857b0b773549f", "message": "[Fix] 修复713,立即点击mpr报错"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 18:52:28+08:00", "id": "9db75860de5deb67a2de88f65e4c03b5253f48eb", "message": "[MOD] 修改快捷键key"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 18:01:48+08:00", "id": "3c07add6837bbae9304bd2ead6481f7aa23c1988", "message": "[MOD] 图文报告tab等高"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 17:11:09+08:00", "id": "48d2cd0ef28b64d96ba0b11ecdd2cd426ef8e338", "message": "[mod] CADS->CAD"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 16:20:30+08:00", "id": "e94316206aefa16e7805fad6159df9b63eb08586", "message": "[Fix] 胶片四角信息闪烁问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 15:29:50+08:00", "id": "2a11256acf3b2bca5278bb6db67aceb5662969d8", "message": "[FIX] TH-671"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 14:39:11+08:00", "id": "e5f0a6a7f887fdfdd89cc47f4912bcd3f5481f08", "message": "[ADD] 增加默认窗"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 13:48:32+08:00", "id": "9866d83ac5ec67afd3842006ee61a51755bed3c2", "message": "[MOD] 修改分支"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 12:57:53+08:00", "id": "994602dcf0d5b01f0c2c615f14d1a0031f6895ce", "message": "[ADD] 修改title"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 12:07:13+08:00", "id": "21edff71fe5f83092922b4fcf2e72e751ecbe817", "message": "[MOD]修复reset bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 11:16:34+08:00", "id": "79f3628c3d9efd87b6bac384d7e330d853593620", "message": "[Fix] 修复CAD-RADS分级为0时图文报告文案"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 10:25:55+08:00", "id": "3d89b59ebb7557ee350e3f162de36463c0e0bbc2", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 09:35:15+08:00", "id": "c8c598a02b34357dd211d80305bd4bd8fd80664a", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 08:44:36+08:00", "id": "94f70a91a7f2dc0ecfd9c6d1da2f706c39cc1780", "message": "[Fix] 修改胶片打印按钮状态"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 07:53:57+08:00", "id": "da3e7ecdcd6f49288f280ff7081f57d71b08db5e", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 07:03:17+08:00", "id": "2224fab963f2dd6da2ff6b08c62168fada6a8f9d", "message": "[Fix] 修改CAD-RADS分级bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 06:12:38+08:00", "id": "d821c51e07baeebcea2db8a3a98f3425979f05cd", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 05:21:59+08:00", "id": "4e8b5e785667a597692bb307497e2043fe1f8ada", "message": "[MOD] 兼容xp"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 04:31:19+08:00", "id": "c7bd790661eec4139a01243da603ef643ef01062", "message": "t Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 03:40:40+08:00", "id": "d86af5a199b550348af29316f5c17f8f844339e8", "message": "[Fix] 从接口获取CAD_RADS分级描述"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 02:50:01+08:00", "id": "e98f528e22f87a3aef482294de762b18cc5c441d", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 01:59:21+08:00", "id": "fb427057a7eae8f348fd26a475f8442e09683ff6", "message": "[MOD] 修改图标"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 01:08:42+08:00", "id": "6105591436a795f2e50755a8d5a2fec1ac2df115", "message": "[MOD] 添加log"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-22 00:18:03+08:00", "id": "2edb8d88a1db542c3ab79958fad648b23a289fd2", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 23:27:23+08:00", "id": "aaf8b6aa6c30b3a4407082d70a39524ff83e5cf7", "message": "[MOD] 图文报告字体"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 22:36:44+08:00", "id": "0b1004024870e95e7108443a8999291217ec15cd", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 21:46:05+08:00", "id": "7c113f2a6a0ceb6bfb8f4293bf253998029f1f04", "message": "[Fix] 去掉console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 20:55:25+08:00", "id": "cbde83106a1732c68ab6f39df8b2540cd03892b0", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 20:04:46+08:00", "id": "7947aacd728fa2454eefefd1181a2003ae3a94f1", "message": "[MOD] logo样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 19:14:07+08:00", "id": "028b463696987a3c968a98afcd36eb64883e5660", "message": "[Fix] 修改CAD-RADS分级图文报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 18:23:27+08:00", "id": "58ea0ac59d49fd7cc1e377faefd67704770f6fa6", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 17:32:48+08:00", "id": "25f3bfc0da6f4dc7bf8b26af32b7b91db453df92", "message": "[Fix] 修复工具栏推送状态"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 16:42:09+08:00", "id": "f2bf7b43a649ca92c66d54e73fab03f290f0397b", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 15:51:29+08:00", "id": "29bb823c88f0d0aaad4c901a37866c03cc9b3b3e", "message": "[FIX] 修改logo"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 15:00:50+08:00", "id": "d01d87243dab425dd14c4437ae769f5873b20eef", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 14:10:11+08:00", "id": "985a0e0c9b16d80fd874662410867dd2edbde461", "message": "[Fix] 修复胶片返回推送工具loading问题,保存UI"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 13:19:32+08:00", "id": "b4aed704dc476541d0db457e7cc253dc795ea721", "message": "[MOD] 消息失败处理"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 12:28:52+08:00", "id": "8940d1bdc1cd93e79ff96ff0bd99394dbf18f2bf", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 11:38:13+08:00", "id": "453ff8ece4c9080c0c9c196d8ec890efeca7b78d", "message": "[MOD] 图文报告字体"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 10:47:34+08:00", "id": "43d992d9cba522eccf5a376139284beabc1be527", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 09:56:54+08:00", "id": "a0aba38f93d9cc09ee335c86af7108a661008109", "message": "[Fix] 添加按钮loading状态"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 09:06:15+08:00", "id": "4f3d392a0219e26f6b96bc095213b160a1f0b9e6", "message": "[MOD] 异常处理"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 08:15:36+08:00", "id": "d06ea317862b19f194580ca1b458db1569c6644b", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 07:24:56+08:00", "id": "691fa1a8d0ae130566ab19a39052e8e4f093efd0", "message": "[MOD] 修改编辑返回本序列"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 06:34:17+08:00", "id": "cf64554b82b1363c3143bd32e0d0683adc2d4caa", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 05:43:38+08:00", "id": "63aeec7ef34fff9f1a51d2e0ba70ff667240a951", "message": "[Fix] 修改列表排序影响数据问题"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 04:52:58+08:00", "id": "e91e8f01d10e92c52c67e8c9b44742c45e5e6741", "message": "[MOD] 编辑后不退出"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 04:02:19+08:00", "id": "07d92f88bf34ec326b9dc2433b6e9b7f3f4abe90", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 03:11:40+08:00", "id": "bb7880390e52070cf9db81c261bc638756b2ad82", "message": "[MOD] 编辑页面不显示"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 02:21:00+08:00", "id": "3a0b4d8a81e743b7fb167c52240510e95550e89d", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 01:30:21+08:00", "id": "5c652d32386fe2b71919104f273d20bf23cab912", "message": "[MOD] 修改组件分支"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-21 00:39:42+08:00", "id": "5b4a99d95aa20d4b567a09eb66abf5b2b5056bc4", "message": "[Fix] 图文报告报错"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 23:49:02+08:00", "id": "1673c9d3e11c1453c1618c6d162818c99ad12093", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 22:58:23+08:00", "id": "0c8f8b6e0a056c14bdf3e44c75fe9c800c58fef4", "message": "[Fix] 胶片保存需求变更"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 22:07:44+08:00", "id": "40969d298a61daee9d0e6426804132fc26c14338", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 21:17:04+08:00", "id": "7af74544e007be043a0f5fca1344e979366e7dd4", "message": "[MOD] 窗宽窗位增加下拉"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 20:26:25+08:00", "id": "ad87890e6b086ed6dc2cc546b889eda6797d9b1a", "message": "[Fix] 去掉console"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 19:35:46+08:00", "id": "f00549d115b1eb32088409b0bca3370bcfe3a0c7", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 18:45:06+08:00", "id": "0a871682ec36362565654c7606f713470f583ddc", "message": "[Fix] CAD-RADS分级和图文报告完成"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 17:54:27+08:00", "id": "05a50e53b01f3c5116e7b3aa67cfbc21d324dd31", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 17:03:48+08:00", "id": "d5b74ce2625129061273727d2f7383ee241b7cda", "message": "[MOD] 消息联调修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 16:13:08+08:00", "id": "d40cefd3bd46dc4aa3f0f6331307681a76ac38ae", "message": "[Fix] CAD-RADS 50%"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 15:22:29+08:00", "id": "0bd1d27777a1bbf2f63325e51ca3dcba63f2a7bb", "message": "[Fix] 兼容数字和字符串参数"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 14:31:50+08:00", "id": "1dabe12166fe66c940e3ad09031a25f240a296f9", "message": "[mod]merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 13:41:11+08:00", "id": "80b7083e9137bf6ef5511e39672839ded1d1b295", "message": "[mod]增加测试路由"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 12:50:31+08:00", "id": "a8a03152f2c87d090a254b3b752bc216a1bc63b7", "message": "[Fix] resolve conflict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 11:59:52+08:00", "id": "219af0e49359c10139f5387fdd416b7ef9222d1d", "message": "[Feature] 新增钙化积分图文报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 11:09:13+08:00", "id": "a33b746092dae2e37405bbe9d470d2b7bf3764c5", "message": "[mod] 对接中线编辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 10:18:33+08:00", "id": "998ed5d8b8c0192898817ecf0edae10de43e7800", "message": "[MOD] 默认冠脉type"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 09:27:54+08:00", "id": "5c81d0dc219a0aa4632297e4c47208a9a0b30425", "message": "[MOD] 选中第一个血管"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 08:37:15+08:00", "id": "10809ed7fca1273790b5a99b7491feb373038229", "message": "[MOD] 钙化积分质量修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 07:46:35+08:00", "id": "f764f6c2bd9473b9e0f57e9a31e50799280a7dde", "message": "[MOD] 处理等效质量为负数"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 06:55:56+08:00", "id": "f136f5c566b699bc03f31260e8f173a447c9460b", "message": "[MOD] 钙化积分精度"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 06:05:17+08:00", "id": "7e2a1ae77fd64a450ebe6dc56eeaf25c88211414", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 05:14:37+08:00", "id": "6cdd8c00a71d0ca736195c546428ec3649179f38", "message": "[MOD] 修改dicomImage路径"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 04:23:58+08:00", "id": "b8b463f375e2497f8bc1c799171a447ec0739f9c", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 03:33:19+08:00", "id": "3717c207b601353bcc6d2e562c412901ff461cc5", "message": "[mod]修改代理地址"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 02:42:39+08:00", "id": "c0a67845fc099abb86dd785dc898540d26f7319e", "message": "[MOD] 等效质量/1000"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 01:52:00+08:00", "id": "dffc59c7f054c4bafc3c7af0f4569a8d5e97a1b0", "message": "[FIX] TH-535"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 01:01:21+08:00", "id": "cad7a58d30e3ada84016f30f3d18827a7a7fc17f", "message": "[MOD] 中线编辑功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-20 00:10:41+08:00", "id": "9c16c6eda6a41f6a08c4695efaf0d576996bc3c6", "message": "merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 23:20:02+08:00", "id": "61ee476b3dce8324d39a3218bcdffa637aa28220", "message": "merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 22:29:23+08:00", "id": "385f4f81870cc0da0c819b09c053f30c4c68f7c9", "message": "[mod]减少无效更新"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 21:38:43+08:00", "id": "b59a6151051e68af7cddad45f52416d380c913dd", "message": "[FIX] TH-537"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 20:48:04+08:00", "id": "6033a462ad9398a77ec59d49ab9536e8f93acc74", "message": "[FIX] TH-536"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 19:57:25+08:00", "id": "48ea72d3048db49ee6ad3b6d4faeb504d673606a", "message": "[mod] 修改sdk链接方式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 19:06:45+08:00", "id": "68d55ce99c38de63ea29d27c3494fdaa2ff3a5ea", "message": "[ADD] 中线编辑功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 18:16:06+08:00", "id": "a26455c816376153cfc49f5e20b090d571923090", "message": "[Fix] 修改组件版本"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 17:25:27+08:00", "id": "eb2594e5febd6110580a56c7a96dadc030d2b31c", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 16:34:47+08:00", "id": "f5896d0f0f802f22558a63af46ce258d66268971", "message": "[Fix] 修改SDK引用"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 15:44:08+08:00", "id": "5e18a3c0cce30e52b6ca6992fd2e2f67927374a9", "message": "[mod]更新ssr逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 14:53:29+08:00", "id": "2ceba1335891216a5fe6b60fa891ed9e89ac2bf9", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 14:02:49+08:00", "id": "e56bce1d7414ee3e60d7ae0ad4efa1ce4c9ac0a1", "message": "[mod]修改ssr相关"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 13:12:10+08:00", "id": "45ce5ed1a1a57eb63c03f136dd4c95f7eb34fa56", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 12:21:31+08:00", "id": "83bdc64f1fce6e95aaf11c7ccda54fb888ad9d53", "message": "[Fix] 添加推送消息"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 11:30:52+08:00", "id": "0a3b1f66b2157905f243a9d9e7a4e122afeaf7b1", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 10:40:12+08:00", "id": "2b13da09014c08ea9e311c0a2fb5bb43bfb2ceaf", "message": "[ADD] 开发钙化积分检查报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 09:49:33+08:00", "id": "5fda42eec8149125b7125d2236e5fb99c7ec2c7f", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 08:58:54+08:00", "id": "05536e23e4135cf5e9c3c07b8568f7e7825fa194", "message": "[Fix] 修复shift事件"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 08:08:14+08:00", "id": "3d4601348d1a564e7909a2988b52294b60d603e1", "message": "[MOD] 修改key"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 07:17:35+08:00", "id": "75273888d1a0bfcac58229ed728b6b4042c77d0e", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 06:26:56+08:00", "id": "cdf690f07144291a863dba15bd40df19824328f8", "message": "[MOD] 图文报告轴位逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 05:36:16+08:00", "id": "2ab896731f7aaccb0e358746bc837e90b30e901c", "message": "[Fix] 更新SDK"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 04:45:37+08:00", "id": "2881303642674a837da0ae13892d4daf612e755e", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 03:54:58+08:00", "id": "58bd39208cc8b537b8474f2764160c1039caebc1", "message": "[Feat] 保存排版弹框"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 03:04:18+08:00", "id": "adfd7ff26be8d470733d8452aa4a6305212fc3af", "message": "[ADD] 钙化积分添加校准参数"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 02:13:39+08:00", "id": "24956dee66b93fac18a1e8330bc1d6ba5cc038dc", "message": "[ADD] 钙化积分计算结果"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 01:23:00+08:00", "id": "fce4f493bfcf4d6eaa0f3a5fce6924108d4f90a7", "message": "[MOD] 数据兼容"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-19 00:32:20+08:00", "id": "fd783cf2709f7fdbd60945be2a7928491a104098", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 23:41:41+08:00", "id": "83e42dad5050532fb10c87951b3dd6bfaa39f38f", "message": "[MOD] 修改resultType"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 22:51:02+08:00", "id": "262a3f89b4dd5d6003a899c97da8cc68b40a2ab1", "message": "Merge branch 'dev-0.4' of ssh://code.infervision.com:2022/feteam/cta into dev-0.4"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 22:00:22+08:00", "id": "ae87be2c18d9d317dedc707489a4881828c093a8", "message": "[Feat] 推送和打印消息组件"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 21:09:43+08:00", "id": "54994aa78964a842c39b328630c2a466f09d232b", "message": "[ADD] 添加钙化积分"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 20:19:04+08:00", "id": "f3785ee80ba85757d39cc28775719b7f18964335", "message": "[Fix] 修改快捷键设置"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 19:28:24+08:00", "id": "e4d3807abca86e967db4342f97b0b78b9f98d6e4", "message": "[MOD] 修改报告段间优先级描述"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 18:37:45+08:00", "id": "45dca5d3759d019f31fe7317fbdf0c3add7e4f85", "message": "[MOD] 图文报告年龄限制20字符"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 17:47:06+08:00", "id": "91ed321d9564be0aa13205af30138b5ba72d3ef4", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 16:56:26+08:00", "id": "87821db60a8bdd8bf54bc51decac51338a6284e1", "message": "[Fix] 竖屏隐藏模式区血管总称"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 16:05:47+08:00", "id": "319626aa177e4a6178c24032758b406a9c2c5a6a", "message": "[MOD] 报告图标大小修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 15:15:08+08:00", "id": "70e2f77e70373736d4df70b2898b4f58e2629790", "message": "[MOD] 优化报告分段"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 14:24:28+08:00", "id": "3e5a5caf777849a8596e8ccc2ae79f05ef78f6f2", "message": "[FIX] CTH-37"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 13:33:49+08:00", "id": "1fc972e232000fcd42dcee1b36152e1aeafdaed3", "message": "[MOD] 操作指南修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 12:43:10+08:00", "id": "40b332a5fecdb9f7a0d85b446c78ca9db4df0078", "message": "[MOD] 图文报告修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 11:52:31+08:00", "id": "616bdf01628f75da723df7d790294ef3647cfe70", "message": "[ADD] summary添加推送打印tag"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 11:01:51+08:00", "id": "12623a8b03a0284374bcf453e3778a3f9662417e", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 10:11:12+08:00", "id": "29175b9222a335bfa608d57a900b99840e8c37aa", "message": "[Fix] 进胶片关闭四角信息,退出打开四角信息"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 09:20:33+08:00", "id": "6471a4c0b084a637e13fad891044938eb12a6bef", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 08:29:53+08:00", "id": "87626142165091892318778679e59103a95d8232", "message": "[MOD] 图文报告编辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 07:39:14+08:00", "id": "71786186f11550e6120838ff2e1a87e9dda3d9f2", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 06:48:35+08:00", "id": "13375fa29def4c5f6e580bfc3312c99da19c2bf4", "message": "[Fix] 修改接口地址,更新SDK包"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 05:57:55+08:00", "id": "3902e3b9ffe96f2e5eff926284a1412d7250a488", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 05:07:16+08:00", "id": "b045b15011f2b1b5616abe4da2742b6c815750be", "message": "[MOD] 修改summary报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 04:16:37+08:00", "id": "f8d1d42c52cd9a822b8fed6c441a6f4dd891a085", "message": "[Fix] 从版本库删除yalc.lock"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 03:25:57+08:00", "id": "8a9bf150784f2d28f4664217bb9b73a9719621fb", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 02:35:18+08:00", "id": "b2ef9e7ead0005ce4dbcf7d6cfb8a8ce9a1065a0", "message": "[Fix] 修复从胶片排版返回首页时DICOM进度为0的错误"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 01:44:39+08:00", "id": "1cdfc08678ad0e3449a7e7d557d1f3d98ca4e24c", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 00:53:59+08:00", "id": "55835c0faf192dedcd4034984894852cebc8bd30", "message": "[MOD] 修改显示工具栏"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-18 00:03:20+08:00", "id": "ec9097bce5e35ba9289323fe488600ce797dd9fa", "message": "[Fix] 将yalc.lock去除"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 23:12:41+08:00", "id": "0574508fee9c23c2fefc9a1fa3f1e10a6ce8d35e", "message": "[Fix] resolve conflict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 22:22:01+08:00", "id": "3a74ef85ad9285204741116de64f1911ef352d1b", "message": "[Fix] dicom加载完成前禁用按钮,取消SDKdebugger"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 21:31:22+08:00", "id": "46ff98f5ffe0d16bb630a8d6b3517957062fe12f", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 20:40:43+08:00", "id": "6ecd1f2ab432133cf664af50313fc3dd6da706cb", "message": "[MOD] 图文报告病例信息丢失"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 19:50:03+08:00", "id": "c454f4caf02a72c1d3925a36ca3785779678d65f", "message": "[mod]增加截图页面"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 18:59:24+08:00", "id": "292f387beedbc842bdec7f5f8799775895e11124", "message": "Merge branch 'dev-0.3' of ssh://code.infervision.com:2022/feteam/cta into dev-0.3"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 18:08:45+08:00", "id": "313388d8e2a9c1b5e3efde9440fd3dcbe780189b", "message": "[MOD] 修改报告bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 17:18:05+08:00", "id": "e45dffd6e726f0c1c51ad823685c1b956db64ac6", "message": "[Fix] resolve confict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 16:27:26+08:00", "id": "4087c49f312331c59e3d864bf0e978ac0aa31f56", "message": "[Fix] resolve confict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 15:36:47+08:00", "id": "9fdc55ac12b7ddf4820b220c9d1cb3e4c93549df", "message": "[Fix] 竖版predictContainer兼容处理"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 14:46:07+08:00", "id": "9a2c7f9d9db45ebf55f87cb566fdc58e1f4a0b44", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 13:55:28+08:00", "id": "d651b49b79ca9fc77d3e7269c9c3b29b852b890c", "message": "[MOD] 优化报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 13:04:49+08:00", "id": "d370c2b7f03011ce76fea7392eef4a902da55d06", "message": "[Fix] 添加竖版退出按钮"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 12:14:10+08:00", "id": "f275cf348a816aead103b43f03d2e597f62236f7", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 11:23:30+08:00", "id": "fbc57ac56f59eee7df1f1d1a263f8c1d18e6e1f3", "message": "[ADD] 接入修改中线"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 10:32:51+08:00", "id": "4dbe650c2e55ee07670f02d66760d8f0501b4d61", "message": "merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 09:42:12+08:00", "id": "7a51598fda1e2478fb8cae4552efaec6a53e6289", "message": "[mod]提交部分生成截图工具"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 08:51:32+08:00", "id": "9dfeb6c1001ce1271e082001aa79d5ed04497791", "message": "[Fix] resolve conflict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 08:00:53+08:00", "id": "3a34f0e34dfa7d917245dbf5e9f8a4a7119662e5", "message": "[Fix] 胶片排版SDK对接完成"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 07:10:14+08:00", "id": "f9f1323cce2b16ce80d72dc3c86a3449645fa4c1", "message": "[MOD] 解开css"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 06:19:34+08:00", "id": "d8671ee54d32cfc1d8baa5b16090eaf76e80ef8a", "message": "[MOD] 修复狭窄位置"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 05:28:55+08:00", "id": "3b0063b6959a8ee91a2e77f14b57e3ff3cad596d", "message": "[mod] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 04:38:16+08:00", "id": "924dcea4fadcfb47b6e3416df1816e47900fd75d", "message": "[MOD] 提交代码"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 03:47:36+08:00", "id": "b01164a37f9391f29f91c249e5e3da208d85512e", "message": "[Fix] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 02:56:57+08:00", "id": "28d3e4eb5ffe57d50ee9edf69b04cdd242c64cd2", "message": "[Feature] 胶片排版布局和拖拽完成"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 02:06:18+08:00", "id": "c12a4d3d4e2eef22cea830fbda710fea1d3122ca", "message": "[ADD] 添加编辑退出按钮"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 01:15:38+08:00", "id": "089fb0fdcde6390d67ff323c535c0bcc35065b03", "message": "[Fix] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-17 00:24:59+08:00", "id": "19a91055647fe320a7c4a41332aa71ce17815417", "message": "[Fix] 修改view布局"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 23:34:20+08:00", "id": "2f12009e6ad12fd784407b55a9b030cd082baf78", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 22:43:40+08:00", "id": "f10e6f5eee85aecd1f86acef0b47039284bff24e", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 21:53:01+08:00", "id": "6c508743faee82c121668b59f9390195b82a24b3", "message": "[ADD] 添加编辑按钮"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 21:02:22+08:00", "id": "1e0d2420cbed84c0e2e34b78ac69a7c7beebaa86", "message": "[Feature] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 20:11:42+08:00", "id": "6a2d0f289f67b0ba4afadd14af57a361a4d14503", "message": "[Feature] 推送打印样式完成"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 19:21:03+08:00", "id": "b4010369d1eebf41b467c77f80471e251311a945", "message": "[MOD] 非钙化key修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 18:30:24+08:00", "id": "efe6148cc91679804ac0095cf50fbd7a38146a96", "message": "[MOD] 狭窄修改优化"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 17:39:44+08:00", "id": "35e1bc29c238f6746fc0632addf54921d54ab8ba", "message": "[MOD] 修改sdk版本"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 16:49:05+08:00", "id": "f247553e1a14f3088062d9952438c6232c09b33d", "message": "[MOD] 整理报告代码"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 15:58:26+08:00", "id": "539b3fee843db07a0323cdec7aa4e173c6fdbe32", "message": "[ADD] 支架心肌桥功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 15:07:46+08:00", "id": "27efe7273c1c235b9e5c759c2731574461f722fd", "message": "[MOD] 修改图文报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 14:17:07+08:00", "id": "a2fa72015821409b1bcac5fee1e3fc65e64819d4", "message": "[ADD] 表格报告生成pdf"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 13:26:28+08:00", "id": "735499c6648b8c60eaa951f3298040b11d0c6811", "message": "[ADD] 图文报告功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 12:35:48+08:00", "id": "b2d24d1f2ed9dff56e2da045a2313988428bebf0", "message": "[ADD] 图文报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 11:45:09+08:00", "id": "30389011c2cceba3028ccef009950b96711fd5ab", "message": "[ADD] 结构化报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 10:54:30+08:00", "id": "22e5c74ed4f201c1b386555b305803302ef2d0ac", "message": "[MOD] 修改滚轮快捷键默认为滚动"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 10:03:51+08:00", "id": "f60198c1dc9fd2e6b3614636711a7b2563781eff", "message": "[FIX] TH-397"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 09:13:11+08:00", "id": "8add9c6648849a320e87977e439203b0d9d3fc44", "message": "[MOD] 导出窗口修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 08:22:32+08:00", "id": "90c3cc7b821c7ea02b7527597a7b7799f440d3b0", "message": "[FIX] TH-389 TH-393"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 07:31:53+08:00", "id": "0e1ce976920d9f0e5cfc4dd1f89200e8ad0a5bc8", "message": "[ADD] 鼠标滚轮添加滚动"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 06:41:13+08:00", "id": "6e726eeca9cf087e82122123cf05dae7ddefcba3", "message": "[MOD] 在线版summary影像bug"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 05:50:34+08:00", "id": "b9352aa44f3228dbc4d19277d4f5c0d1b0d07486", "message": "[MOD] 编辑工具在轴位使用"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 04:59:55+08:00", "id": "f2b8d868c1b4ce4a9c3cc31727423a004b935e25", "message": "[MOD] 修改接入sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 04:09:15+08:00", "id": "87fdb513bf1ed957d307e65a7a3137c801be4b84", "message": "[MOD] 修改字段"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 03:18:36+08:00", "id": "8dfc36d3b81f778081ce02392574b399c622a3cc", "message": "[FIX] TH-370"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 02:27:57+08:00", "id": "8c0b1050ba69d028cdcd2e1035bec54b00708be9", "message": "[MOD] 需求更改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 01:37:17+08:00", "id": "dc8ed7172cff5eb57ed70876feb439f0b309f270", "message": "merge"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-16 00:46:38+08:00", "id": "d7ea836c84eb77c7290ce62ed46b441fa8521070", "message": "[mod]更新联调配置"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 23:55:59+08:00", "id": "8a5fa08c835555172df672cd9f771f80d96323b6", "message": "[MOD] 狭窄阈值读取"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 23:05:19+08:00", "id": "d2e3ca7b213e14adb8b5d0ca25abf7065167a428", "message": "[ADD] 导出功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 22:14:40+08:00", "id": "4627dc3e9c320c1cc329afaf33c125a7cb0e2abd", "message": "[ADD] 注册版summary"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 21:24:01+08:00", "id": "25ed3f39842f5672ee99eb26e2573133837c1d0f", "message": "[ADD] 注册版结构化报告"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 20:33:21+08:00", "id": "a7cb25ed8d0eb1b30379d0180c97cb2ea5f1561d", "message": "[FIX] TH-361"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 19:42:42+08:00", "id": "9b8228e66260d23b0591728c4eab5d8bf0aaf43a", "message": "[MOD] 关于文案换行"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 18:52:03+08:00", "id": "17f34abdec373623a9c658d63456ec7f6625f584", "message": "[MOD] 报告修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 18:01:23+08:00", "id": "c3dff57ba0d6d385b5c0a3828ded91a9b26af051", "message": "[mod] TH-333 TH-330 TH-334"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 17:10:44+08:00", "id": "cf25c7cd5283fde99d829fab9ec4af57e2ff152a", "message": "[add] 设置和操作指南更改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 16:20:05+08:00", "id": "00cf3ee94231046e834c230d15929074fb0ae3d4", "message": "[MOD] 修复拉直cpr四角信息"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 15:29:25+08:00", "id": "bf3584c0f349b28766b5d95d3ab039603d55b7c8", "message": "[MOD] bug修改"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 14:38:46+08:00", "id": "2d83a50afd24be9442148476f69a2d4e4c0c4a1f", "message": "[MOD] 产品优化"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 13:48:07+08:00", "id": "c5813d2f7ef46f8fb3871a3076828af6ee7250b8", "message": "[MOD] 解决冲突"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 12:57:27+08:00", "id": "eedf44abbe122711eaf072d81b28e08886890ad6", "message": "[MOD] 恢复添加toolTip"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 12:06:48+08:00", "id": "22a4701b219cd0fd2e8231ae46b15a6a49a4bb0b", "message": "[mod]提交无预测结果兼容"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 11:16:09+08:00", "id": "29431888669c9200c594b1584c1892595404c237", "message": "[MOD] 处理series"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 10:25:30+08:00", "id": "e1a360f1a0b593779dd05ce9b7fa68e8d02484d3", "message": "[MOD] 产品优化"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 09:34:50+08:00", "id": "90a738b9624073786bed7a046a06fe4ca9dfae71", "message": "[ADD] VR切换"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 08:44:11+08:00", "id": "a053b3bed0213aaef048350412c46126a62fcb5d", "message": "[ADD] 接入vr"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 07:53:32+08:00", "id": "e1759e1cfe4c10c69a2459cd581da7415d3de335", "message": "[ADD] 名称映射"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 07:02:52+08:00", "id": "49c13e07dcd178f7d1be3c2407b8358d341b2b9c", "message": "[ADD] cpr联动"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 06:12:13+08:00", "id": "1327762b317e1d7204dd9c6b7e5cfc057c7d4bd0", "message": "[ADD] cpr接sdk"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 05:21:34+08:00", "id": "1ee82295fcedbcdbd52a006638fc4f35d6091465", "message": "[ADD] 添加预测状态"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 04:30:54+08:00", "id": "57ef794c940f2ad71e0cb70de7fbbb07a0af603e", "message": "[ADD] 计算坐标"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 03:40:15+08:00", "id": "bad0366b282baf3d1a192a18cda566934a0c0f94", "message": "[ADD] 联动逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 02:49:36+08:00", "id": "cd4e0851536de0e1107d4518f88e4eb2853153fc", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 01:58:56+08:00", "id": "28f134f8799d0868d51665f6a053832061cc3c66", "message": "[MOD] 修改resultType"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 01:08:17+08:00", "id": "8905dee15e9744cc3afe721b2401606744314edd", "message": "[MOD] 优化代码"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-15 00:17:38+08:00", "id": "9eb2d308710ac9fc275f94540666e1931d87006d", "message": "[ADD] 列表添加占位图"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 23:26:58+08:00", "id": "caa9b5a392e6165e2de0b70862b02913d9f55b07", "message": "[MOD] tab逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 22:36:19+08:00", "id": "c3187acd7ee1f33d0ebd5e47f95b565b5cb1c65c", "message": "[MOD] 影像结果逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 21:45:40+08:00", "id": "83ff8197998244d133a285d90e627e8a7f5b0782", "message": "[MOD] 修改样式"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 20:55:00+08:00", "id": "50ea5c0c71940a8e5924e61ac02479d3f54aac96", "message": "[ADD] 列表第一条默认选中"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 20:04:21+08:00", "id": "c1e56d256fc750396bfcf17f1dc7a28eb0df1643", "message": "[ADD] 模式区血管名称映射"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 19:13:42+08:00", "id": "aecc6037c90a8b4386a6aca9bd4198c8ce8f0366", "message": "[add] 斑块多选功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 18:23:02+08:00", "id": "0f1f31e7308cae69b1a98b2eb718c8790aaa3d59", "message": "[MOD] mock调试列表"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 17:32:23+08:00", "id": "90a56d81b7e6d9ee15553c62513c325c6946450d", "message": "[ADD] 列表编辑，恢复功能"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 16:41:44+08:00", "id": "fa452f12ec25b1bcc1709acdce81d40c81b5df44", "message": "[ADD] 提交列表逻辑"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 15:51:04+08:00", "id": "8d55bb21c9effec61df90cf5eaccc1780dbcf625", "message": "[ADD] 添加关于信息"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 15:00:25+08:00", "id": "0ea9e829283c1ae2086e38119e20663fbc0ea984", "message": "[ADD] mode predict"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 14:09:46+08:00", "id": "8f59761167737e2c57a2af1779c2dbebbd80d777", "message": "[ADD] 添加翻译"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 13:19:06+08:00", "id": "54cbac2a5887373d6f10e2c38f5b8d493ae26215", "message": "[ADD] summary,predictlist"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 12:28:27+08:00", "id": "9662ad6166c162e23d49d62966a0106a070e3d14", "message": "[ADD] 增加模式区"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 11:37:48+08:00", "id": "9be5714881d3ff501950be100ea07d1da80b1e34", "message": "[ADD] 初始化项目"}
+{"author": {"email": "xshuai@infervision.com", "name": "xshuai"}, "date": "2026-04-14 10:47:08+08:00", "id": "afe712ce082390b04259b6e617ef98dbda346c3b", "message": "Add new file"}

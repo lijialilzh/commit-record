@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NMPA Commit 修改工具</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --panel: #171a23;
+      --panel2: #1e2230;
+      --border: #2a2f3f;
+      --text: #e6e8ee;
+      --muted: #8b91a5;
+      --accent: #4f8cff;
+      --accent2: #6c5ce7;
+      --green: #2ecc71;
+      --red: #ff5c5c;
+      --yellow: #f5b942;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      display: flex; align-items: center; gap: 16px;
+      padding: 16px 24px;
+      background: linear-gradient(90deg, #1a1e2b, #171a23);
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 10;
+    }
+    header h1 { font-size: 18px; font-weight: 600; }
+    header .sub { color: var(--muted); font-size: 12px; }
+    .logo {
+      width: 34px; height: 34px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; color: #fff;
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 20px 24px; }
+    .steps { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+    .step {
+      flex: 1; min-width: 180px; padding: 12px 16px; border-radius: 10px;
+      background: var(--panel); border: 1px solid var(--border);
+      color: var(--muted); font-size: 13px; cursor: pointer;
+      display: flex; align-items: center; gap: 8px; transition: all .2s;
+    }
+    .step .num {
+      width: 24px; height: 24px; border-radius: 50%; background: var(--panel2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 600; flex-shrink: 0;
+    }
+    .step.active { border-color: var(--accent); color: var(--text); }
+    .step.active .num { background: var(--accent); color: #fff; }
+    .step.done { border-color: var(--green); color: var(--text); }
+    .step.done .num { background: var(--green); color: #0f1117; }
+    .step-panel { animation: fadeIn .25s; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    /* 自定义确认弹窗 */
+    .modal-mask {
+      position: fixed; inset: 0; background: rgba(0,0,0,.6);
+      display: flex; align-items: center; justify-content: center; z-index: 200;
+    }
+    .modal {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 24px; max-width: 420px; width: 90%; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    }
+    .modal h3 { font-size: 15px; margin-bottom: 12px; }
+    .modal p { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; white-space: pre-wrap; }
+    .modal .modal-btns { display: flex; gap: 10px; justify-content: flex-end; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; margin-bottom: 16px;
+    }
+    .card h2 { font-size: 14px; margin-bottom: 12px; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    input[type="text"], input[type="datetime-local"], textarea, select {
+      width: 100%; padding: 9px 12px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--panel2); color: var(--text);
+      font-size: 13px; outline: none; transition: border .15s;
+    }
+    input:focus, textarea:focus, select:focus { border-color: var(--accent); }
+    textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; }
+    .btn {
+      padding: 9px 16px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--panel2); color: var(--text); font-size: 13px; cursor: pointer;
+      transition: all .15s; white-space: nowrap;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.primary:hover { background: #3d7bf0; }
+    .btn.green { background: var(--green); border-color: var(--green); color: #0f1117; }
+    .btn.danger { background: transparent; border-color: var(--red); color: var(--red); }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+    .switch { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+    .switch input { display: none; }
+    .switch .track {
+      width: 44px; height: 24px; border-radius: 24px; background: #3a4055;
+      position: relative; transition: .2s; flex-shrink: 0;
+      border: 1px solid #4a5168;
+    }
+    .switch .track::after {
+      content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%;
+      background: #c9cedd; top: 2px; left: 2px; transition: .2s;
+    }
+    .switch input:checked + .track { background: var(--accent); border-color: var(--accent); }
+    .switch input:checked + .track::after { left: 22px; background: #fff; }
+    .rule-row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+    .rule-row input { flex: 1; }
+    .rule-row .btn { flex-shrink: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; font-size: 12px; position: sticky; top: 0; background: var(--panel); }
+    td input, td textarea {
+      background: transparent; border-color: transparent; padding: 6px 8px;
+      color: var(--text); -webkit-text-fill-color: var(--text);
+      caret-color: var(--text);
+    }
+    td input:hover, td textarea:hover { border-color: var(--border); }
+    td input:focus, td textarea:focus { border-color: var(--accent); background: var(--panel2); }
+    /* Message 列：更宽、自动高度、可读性更好 */
+    td textarea.cell-msg {
+      width: 100%; min-width: 420px; min-height: 44px;
+      font-size: 13px; line-height: 1.5; color: var(--text);
+      -webkit-text-fill-color: var(--text);
+      background: transparent; background-color: transparent;
+      resize: vertical; overflow: auto;
+    }
+    /* 表格行：去掉修改高亮的灰色底色，避免遮挡文字 */
+    tr { background: transparent !important; }
+    td input.cell-date { min-width: 150px; }
+    td input.cell-name { min-width: 90px; }
+    td input.cell-email { min-width: 160px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; }
+    .tag.id { background: #2a2f3f; color: var(--muted); }
+    .table-wrap { max-height: 560px; overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
+    .stats { display: flex; gap: 20px; color: var(--muted); font-size: 13px; }
+    .stats b { color: var(--text); }
+    .toast {
+      position: fixed; bottom: 24px; right: 24px; padding: 12px 18px;
+      border-radius: 8px; background: var(--panel2); border: 1px solid var(--border);
+      font-size: 13px; opacity: 0; transform: translateY(10px); transition: .25s; z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast.ok { border-color: var(--green); }
+    .toast.err { border-color: var(--red); }
+    .hidden { display: none !important; }
+    .empty { text-align: center; color: var(--muted); padding: 60px 0; }
+    .empty .big { font-size: 40px; margin-bottom: 12px; }
+    .dropzone {
+      border: 2px dashed var(--border); border-radius: var(--radius);
+      padding: 40px; text-align: center; color: var(--muted); cursor: pointer; transition: .2s;
+    }
+    .dropzone:hover, .dropzone.drag { border-color: var(--accent); color: var(--accent); }
+    .section-title { font-size: 13px; font-weight: 600; margin: 16px 0 10px; color: var(--text); }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .output-box {
+      background: #0a0c12; border: 1px solid var(--border); border-radius: 8px;
+      padding: 12px; font-family: ui-monospace, Menlo, monospace; font-size: 12px;
+      white-space: pre-wrap; max-height: 300px; overflow: auto; color: #9fe8a0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">N</div>
+    <div>
+      <h1>NMPA Commit 修改工具</h1>
+      <div class="sub">可视化编辑 commit 的时间 / 作者 / 提交信息</div>
+    </div>
+    <button class="btn" id="logoutBtn" style="margin-left:auto">退出登录</button>
+  </header>
+
+  <div class="container">
+    <!-- 步骤导航 -->
+    <div class="steps">
+      <div class="step active" id="stepNav1" data-step="1"><span class="num">1</span> Clone 仓库</div>
+      <div class="step" id="stepNav2" data-step="2"><span class="num">2</span> 导出 commits.json</div>
+      <div class="step" id="stepNav3" data-step="3"><span class="num">3</span> 编辑提交信息</div>
+      <div class="step" id="stepNav4" data-step="4"><span class="num">4</span> 导出结果到服务器</div>
+      <div class="step" id="stepNav5" data-step="5"><span class="num">5</span> 导入到仓库</div>
+    </div>
+
+    <!-- ============ 第一步：Clone ============ -->
+    <div class="step-panel" id="stepPanel1">
+    <!-- 第零步：批量 clone -->
+    <div class="card" id="cloneCard">
+      <h2>① Clone 仓库到本地服务器</h2>
+
+      <!-- Excel 导入 -->
+      <div class="section-title">📊 导入 Excel（按模块自动分类）</div>
+      <div class="rule-row">
+        <input type="file" id="excelInput" accept=".xlsx,.xls" class="hidden" />
+        <button class="btn" id="excelPickBtn">选择 Excel 文件</button>
+        <span class="hint" id="excelFileName" style="margin:0">未选择文件</span>
+      </div>
+      <div class="grid hidden" id="excelConfig" style="margin-top:10px">
+        <div>
+          <label>模块名列（用于分类）</label>
+          <select id="moduleCol"></select>
+        </div>
+        <div>
+          <label>仓库地址列（git地址）</label>
+          <select id="urlCol"></select>
+        </div>
+        <div>
+          <label>目录名列（可选，建议选「项目」）</label>
+          <select id="nameCol"></select>
+        </div>
+        <div>
+          <label>分支列（可选）</label>
+          <select id="branchCol"></select>
+        </div>
+        <div>
+          <label>commitId 列（可选）</label>
+          <select id="commitCol"></select>
+        </div>
+      </div>
+      <div class="toolbar hidden" id="excelActions" style="margin-top:10px">
+        <button class="btn primary" id="applyExcelBtn">按模块分组生成</button>
+      </div>
+
+      <div class="section-title">🖥 本地服务器信息（clone 目标位置）</div>
+      <div class="grid">
+        <div>
+          <label>本地服务器 IP</label>
+          <input type="text" id="serverIp" value="10.10.22.35" />
+        </div>
+        <div>
+          <label>SSH 用户名</label>
+          <input type="text" id="serverUser" value="tx-deepocean" />
+        </div>
+        <div>
+          <label>SSH 端口</label>
+          <input type="text" id="serverPort" value="22" />
+        </div>
+        <div>
+          <label>本地目录（clone 到服务器的哪个目录）</label>
+          <input type="text" id="localDir" value="/media/tx-deepocean/Data" />
+        </div>
+      </div>
+      <div class="hint">已预填默认值，可按需修改。工具通过 SSH 登录本地服务器，在「本地目录」下执行 git clone。</div>
+
+      <div class="section-title">🔑 源仓库 SSH 配置（服务器访问源仓库用）</div>
+      <div class="grid">
+        <div>
+          <label>源仓库 SSH 端口</label>
+          <input type="text" id="srcSshPort" value="2022" />
+        </div>
+        <div>
+          <label>源仓库 SSH 密钥路径</label>
+          <input type="text" id="srcSshKey" value="~/.ssh/code_infervision_key" />
+        </div>
+      </div>
+      <div class="hint">已预填默认值，可按需修改。</div>
+
+      <div class="section-title">📝 手动添加仓库</div>
+      <div class="hint" style="margin-bottom:8px">每行末尾的「前100条」开关：勾选后该仓库用浅克隆（git clone -b 分支 --single-branch --depth=100）。</div>
+      <div id="cloneList"></div>
+      <button class="btn" id="addCloneRow">+ 添加仓库</button>
+      <div class="toolbar" style="margin-top:12px">
+        <button class="btn primary" id="cloneBtn">🚀 批量 Clone</button>
+      </div>
+      <div class="output-box hidden" id="cloneOutput"></div>
+
+      <div class="section-title">📦 归档管理（把项目挪到指定目录下）</div>
+      <div class="hint" style="margin-bottom:10px">例如 clone 下来 A、B、C 三个项目，可以把 B、C 挪到 A 下面。默认已填入上方「本地目录」。</div>
+      <div class="rule-row">
+        <input type="text" id="archiveBaseDir" placeholder="要查看的目录" />
+        <button class="btn" id="listDirsBtn">📂 列出子目录</button>
+      </div>
+      <div class="rule-row" style="margin-top:10px">
+        <input type="text" id="archiveTarget" placeholder="目标目录（A，完整路径）" />
+      </div>
+      <div class="toolbar" style="margin-top:10px">
+        <button class="btn primary" id="moveDirsBtn">📦 移动（保留 .git）</button>
+        <button class="btn danger" id="moveDirsDelGitBtn">🗑 移动并删除 .git</button>
+      </div>
+      <div id="archiveDirList" style="margin-top:10px"></div>
+      <div class="output-box hidden" id="archiveOutput"></div>
+
+      <div class="toolbar" style="margin-top:16px; border-top:1px solid var(--border); padding-top:16px">
+        <button class="btn green" id="toStep2Btn">下一步：导出 commits.json →</button>
+      </div>
+    </div>
+    </div>
+
+    <!-- ============ 第二步：导出 ============ -->
+    <div class="step-panel hidden" id="stepPanel2">
+    <div class="card">
+      <h2>② 从服务器导出 commits.json</h2>
+      <div class="hint" style="margin-bottom:12px">填写服务器信息和仓库路径，导出该仓库的 commit 历史。导出后自动进入编辑步骤。</div>
+
+      <div class="section-title">🖥 服务器信息</div>
+      <div class="grid">
+        <div>
+          <label>服务器 IP</label>
+          <input type="text" id="expIp" value="10.10.22.35" />
+        </div>
+        <div>
+          <label>SSH 用户名</label>
+          <input type="text" id="expUser" value="tx-deepocean" />
+        </div>
+        <div>
+          <label>SSH 端口</label>
+          <input type="text" id="expPort" value="22" />
+        </div>
+      </div>
+
+      <div class="section-title">📁 仓库路径（服务器上的绝对路径）</div>
+      <div class="rule-row">
+        <input type="text" id="expRepoPath" placeholder="服务器上的仓库绝对路径，从第一步自动带入" />
+      </div>
+      <div class="hint">从第一步「归档管理」的目标目录自动带入，也可手动修改。</div>
+
+      <div class="section-title">💾 提交归档文件（git add + commit）</div>
+      <div class="switch" style="margin-bottom:10px">
+        <input type="checkbox" id="commitEnabled" />
+        <span class="track"></span>
+        <span>启用提交步骤（开启后必须先提交才能导出）</span>
+      </div>
+      <div id="commitArea" class="hidden">
+        <div class="hint" style="margin-bottom:10px">把归档挪入的文件提交到目标仓库，提交信息可自定义。</div>
+        <div class="rule-row">
+          <input type="text" id="commitMessage" value="add files" placeholder="提交信息" />
+          <button class="btn primary" id="gitCommitBtn">💾 git add . && git commit</button>
+        </div>
+        <div class="output-box hidden" id="commitOutput"></div>
+      </div>
+
+      <div class="section-title">📤 导出 commits.json</div>
+      <div class="rule-row">
+        <button class="btn primary" id="exportCommitsBtn">📤 导出 commits.json</button>
+      </div>
+      <div class="output-box hidden" id="exportOutput"></div>
+
+      <div class="toolbar" style="margin-top:16px; border-top:1px solid var(--border); padding-top:16px">
+        <button class="btn" id="backToStep1Btn">← 上一步</button>
+        <button class="btn green" id="toStep3Btn">下一步：编辑提交信息 →</button>
+      </div>
+    </div>
+    </div>
+
+    <!-- ============ 第三步：编辑 ============ -->
+    <div class="step-panel hidden" id="stepPanel3">
+    <!-- 第二步：规则 -->
+    <div class="card" id="ruleCard">
+      <h2>③ 批量修改规则</h2>
+
+      <div class="section-title">⏱ 时间分配</div>
+      <div class="grid">
+        <div>
+          <label>开始时间（最新 commit）</label>
+          <input type="datetime-local" id="timeStart" step="1" />
+        </div>
+        <div>
+          <label>结束时间（最早 commit）</label>
+          <input type="datetime-local" id="timeEnd" step="1" />
+        </div>
+        <div>
+          <label>时区</label>
+          <input type="text" id="timeTz" value="+08:00" />
+        </div>
+      </div>
+      <div class="switch" style="margin-top:10px">
+        <input type="checkbox" id="timeEnabled" checked />
+        <span class="track"></span>
+        <span>启用时间分配（第 1 条 → 开始时间，最后 1 条 → 结束时间，中间均匀分布）</span>
+      </div>
+
+      <div class="section-title">👤 作者（name / email）</div>
+      <div class="grid">
+        <div>
+          <label>统一 Name</label>
+          <input type="text" id="authorName" placeholder="lpeng" />
+        </div>
+        <div>
+          <label>统一 Email</label>
+          <input type="text" id="authorEmail" placeholder="lpeng@infervision.com" />
+        </div>
+      </div>
+      <div class="switch" style="margin-top:10px">
+        <input type="checkbox" id="authorEnabled" />
+        <span class="track"></span>
+        <span>启用作者统一替换</span>
+      </div>
+
+      <div class="section-title">💬 Message 修改</div>
+      <div class="switch" style="margin-bottom:10px">
+        <input type="checkbox" id="msgEnabled" />
+        <span class="track"></span>
+        <span>启用 Message 修改</span>
+      </div>
+      <div class="grid">
+        <div>
+          <label>前缀（加在 message 前）</label>
+          <input type="text" id="msgPrefix" placeholder="例如：fix: " />
+        </div>
+        <div>
+          <label>后缀（加在 message 后）</label>
+          <input type="text" id="msgSuffix" placeholder="" />
+        </div>
+      </div>
+      <div class="section-title" style="margin-top:12px">查找替换（支持正则）</div>
+      <div id="replacements"></div>
+      <button class="btn" id="addReplacement">+ 添加替换规则</button>
+
+      <div class="section-title">删除包含以下内容的行（正则）</div>
+      <div id="removeLines"></div>
+      <button class="btn" id="addRemoveLine">+ 添加删除行规则</button>
+
+      <div class="section-title" style="margin-top:14px">🗓 根据时间自动生成 Message（TXZQ 清单）</div>
+      <div class="switch" style="margin-bottom:10px">
+        <input type="checkbox" id="txzqEnabled" />
+        <span class="track"></span>
+        <span>启用：按 commit 时间就近匹配 TXZQ 编号并生成 message</span>
+      </div>
+      <div id="txzqArea" class="hidden">
+        <div class="hint" style="margin-bottom:8px">粘贴清单，每行一条：<code>编号&nbsp;&nbsp;姓名&nbsp;&nbsp;时间</code>（Tab 或空格分隔，如 <code>TXZQ-12&nbsp;&nbsp;徐帅&nbsp;&nbsp;2026-05-11 17:31</code>）</div>
+        <textarea id="txzqList" rows="6" placeholder="TXZQ-12&#9;徐帅&#9;2026-05-11 17:31&#10;TXZQ-13&#9;徐帅&#9;2026-05-11 18:53&#10;TXZQ-14&#9;徐帅&#9;2026-05-12 10:36&#10;TXZQ-15&#9;徐帅&#9;2026-05-12 11:49"></textarea>
+        <div class="grid" style="margin-top:10px">
+          <div>
+            <label>Message 模板（{编号} 会被替换为 TXZQ 编号）</label>
+            <input type="text" id="txzqTemplate" value="修复了{编号} Bug" />
+          </div>
+          <div>
+            <label>最大时间差（分钟，可选；超过则跳过该 commit）</label>
+            <input type="text" id="txzqMaxDiff" placeholder="留空表示不限" />
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar" style="margin-top:16px">
+        <button class="btn primary" id="applyBtn">应用规则</button>
+        <button class="btn" id="resetBtn">重置为原始数据</button>
+      </div>
+    </div>
+
+    <!-- 第三步：编辑表格 -->
+    <div class="card" id="tableCard">
+      <h2>逐条编辑 / 预览</h2>
+      <div class="stats" style="margin-bottom:12px">
+        <span>总记录数：<b id="totalCount">0</b></span>
+        <span>已修改：<b id="changedCount">0</b></span>
+      </div>
+      <div class="toolbar" style="margin-bottom:12px">
+        <button class="btn" id="viewTableBtn">📋 表格视图</button>
+        <button class="btn" id="viewTextBtn">📝 文本视图</button>
+      </div>
+      <!-- 表格视图 -->
+      <div id="tableView">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:40px">#</th>
+                <th style="width:110px">ID</th>
+                <th style="width:170px">时间</th>
+                <th style="width:110px">Name</th>
+                <th style="width:180px">Email</th>
+                <th>Message</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <!-- 文本视图 -->
+      <div id="textView" class="hidden">
+        <div class="hint" style="margin-bottom:8px">每行一条 JSON，直接在某一行改文字即可；改完点「应用文本修改」生效。</div>
+        <textarea id="textEditor" rows="20" spellcheck="false"
+          style="font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6"></textarea>
+        <div class="toolbar" style="margin-top:10px">
+          <button class="btn primary" id="applyTextBtn">应用文本修改</button>
+        </div>
+      </div>
+      <div class="toolbar" style="margin-top:16px">
+        <button class="btn green" id="exportBtn">⬇ 下载 commits_result.json（本机）</button>
+        <button class="btn primary" id="toStep4Btn2">📤 上传到服务器（下一步）</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <button class="btn" id="backToStep2Btn">← 上一步</button>
+      <button class="btn green" id="toStep4Btn">下一步：导出结果到服务器 →</button>
+    </div>
+    </div>
+
+    <!-- ============ 第四步：导出结果到服务器 ============ -->
+    <div class="step-panel hidden" id="stepPanel4">
+      <div class="card">
+        <h2>④ 导出 commits_result.json 到服务器</h2>
+        <div class="hint" style="margin-bottom:12px">把编辑后的结果上传到服务器指定目录，供下一步导入使用。</div>
+
+        <div class="section-title">🖥 服务器信息</div>
+        <div class="grid">
+          <div>
+            <label>服务器 IP</label>
+            <input type="text" id="upIp" value="10.10.22.35" />
+          </div>
+          <div>
+            <label>SSH 用户名</label>
+            <input type="text" id="upUser" value="tx-deepocean" />
+          </div>
+          <div>
+            <label>SSH 端口</label>
+            <input type="text" id="upPort" value="22" />
+          </div>
+        </div>
+
+        <div class="section-title">📁 目标目录（服务器上存放 commits_result.json 的目录）</div>
+        <div class="rule-row">
+          <input type="text" id="upTargetDir" placeholder="/media/tx-deepocean/Data/TXZQ/test" />
+          <button class="btn primary" id="uploadResultBtn">📤 上传 commits_result.json</button>
+        </div>
+        <div class="hint">上传后文件保存为：目标目录/commits_result.json</div>
+        <div class="output-box hidden" id="uploadOutput"></div>
+
+        <div class="toolbar" style="margin-top:16px; border-top:1px solid var(--border); padding-top:16px">
+          <button class="btn" id="backToStep3Btn">← 上一步</button>
+          <button class="btn green" id="toStep5Btn">下一步：导入到仓库 →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 第五步：导入到仓库 ============ -->
+    <div class="step-panel hidden" id="stepPanel5">
+      <div class="card">
+        <h2>⑤ 导入 commits_result.json 到仓库</h2>
+        <div class="hint" style="margin-bottom:12px">在服务器上执行 docker 导入命令，重写仓库历史。操作前请务必备份仓库！</div>
+
+        <div class="section-title">🖥 服务器信息</div>
+        <div class="grid">
+          <div>
+            <label>服务器 IP</label>
+            <input type="text" id="imIp" value="10.10.22.35" />
+          </div>
+          <div>
+            <label>SSH 用户名</label>
+            <input type="text" id="imUser" value="tx-deepocean" />
+          </div>
+          <div>
+            <label>SSH 端口</label>
+            <input type="text" id="imPort" value="22" />
+          </div>
+        </div>
+
+        <div class="section-title">📁 仓库路径（服务器上的绝对路径）</div>
+        <div class="rule-row">
+          <input type="text" id="imRepoPath" placeholder="/media/tx-deepocean/Data/TXZQ/test/NeoViewer/cta" />
+        </div>
+
+        <div class="section-title">📄 JSON 文件路径（服务器上的绝对路径）</div>
+        <div class="rule-row">
+          <input type="text" id="imJsonPath" placeholder="/media/tx-deepocean/Data/TXZQ/test/commits_result.json" />
+        </div>
+
+        <div class="toolbar" style="margin-top:12px">
+          <button class="btn danger" id="importBtn">⚠ 执行导入（重写仓库历史）</button>
+        </div>
+        <div class="hint">等价命令：bash modifier.sh modify &lt;仓库路径&gt; commits_result.json</div>
+        <div class="output-box hidden" id="importOutput"></div>
+
+        <div class="section-title">🚀 Push 到新仓库</div>
+        <div class="hint" style="margin-bottom:10px">导入成功后，把重写后的历史推送到新的远程仓库。支持 SSH 地址，或 HTTP 地址 + 用户名密码。</div>
+        <div class="grid">
+          <div>
+            <label>新远程仓库地址（SSH 或 HTTP）</label>
+            <input type="text" id="pushRemoteUrl" placeholder="ssh://git@192.168.111.10:2022/xxx/xxx.git 或 http://172.16.8.97/txzq/neoviewer.git" />
+          </div>
+          <div>
+            <label>分支名</label>
+            <input type="text" id="pushBranch" value="dev" />
+          </div>
+        </div>
+        <div class="section-title" style="margin-top:12px">🔑 HTTP 认证（仅 HTTP 地址需要）</div>
+        <div class="grid">
+          <div>
+            <label>用户名</label>
+            <input type="text" id="pushHttpUser" placeholder="HTTP 用户名（SSH 地址留空）" />
+          </div>
+          <div>
+            <label>密码 / Token</label>
+            <input type="password" id="pushHttpPass" placeholder="HTTP 密码或 Access Token" />
+          </div>
+        </div>
+        <div class="toolbar" style="margin-top:12px">
+          <button class="btn" id="pushBranchesBtn">查看分支</button>
+          <button class="btn" id="pushAddBtn">① 添加新 origin</button>
+          <button class="btn" id="pushRemoveBtn">①b 删除 origin</button>
+          <button class="btn" id="pushLsBtn">② 验证连接 ls-remote</button>
+          <button class="btn danger" id="pushForceBtn">③ 强制推送</button>
+        </div>
+        <div class="hint">步骤：① 添加新 origin（重复时先 ①b 删除）→ ② 验证连接 → ③ 强制推送</div>
+        <div class="output-box hidden" id="pushOutput"></div>
+
+        <div class="toolbar" style="margin-top:16px; border-top:1px solid var(--border); padding-top:16px">
+          <button class="btn" id="backToStep4Btn">← 上一步</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let records = [];        // 当前记录
+    let original = [];       // 原始记录（深拷贝）
+
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s).replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    // 退出登录
+    $("logoutBtn").onclick = async () => {
+      await fetch("/api/logout", { method: "POST" });
+      location.href = "/";
+    };
+
+    // 全局 fetch 包装：遇到 401 未登录时跳转到登录页
+    const origFetch = window.fetch;
+    window.fetch = async (...args) => {
+      const res = await origFetch(...args);
+      if (res.status === 401) {
+        const data = await res.clone().json().catch(() => null);
+        if (data && data.need_login) {
+          location.href = "/";
+          throw new Error("未登录");
+        }
+      }
+      return res;
+    };
+
+    // 开关点击切换（checkbox 被 CSS 隐藏，需手动处理点击；用事件委托覆盖动态添加的开关）
+    document.addEventListener("click", e => {
+      const sw = e.target.closest(".switch");
+      if (!sw) return;
+      // 点击开关内的删除按钮等不触发切换
+      if (e.target.closest("button")) return;
+      const cb = sw.querySelector("input[type=checkbox]");
+      if (cb) {
+        cb.checked = !cb.checked;
+        // 手动触发 change 事件，让依赖 change 的逻辑（如提交开关）生效
+        cb.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    });
+
+    const toast = (msg, ok = true) => {
+      const t = $("toast");
+      t.textContent = msg;
+      t.className = "toast show " + (ok ? "ok" : "err");
+      setTimeout(() => t.className = "toast", 2500);
+    };
+
+    // ---------- 步骤切换 ----------
+    function goStep(n) {
+      if (n === 2) syncExpRepoPath();
+      if (n === 4 || n === 5) syncImportPaths();
+      for (let i = 1; i <= 5; i++) {
+        $("stepPanel" + i).classList.toggle("hidden", i !== n);
+        const nav = $("stepNav" + i);
+        nav.classList.toggle("active", i === n);
+        if (i < n) nav.classList.add("done");
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    // 把归档管理的「目标目录」带到第二步的「仓库路径」（仅当仓库路径为空时）
+    function syncExpRepoPath() {
+      const target = $("archiveTarget").value.trim();
+      if (target && !$("expRepoPath").value.trim()) $("expRepoPath").value = target;
+    }
+    // 把第二步的仓库路径带到第四步目标目录、第五步仓库路径
+    function syncImportPaths() {
+      const repoPath = $("expRepoPath").value.trim();
+      if (repoPath) {
+        if (!$("upTargetDir").value.trim()) $("upTargetDir").value = repoPath;
+        if (!$("imRepoPath").value.trim()) $("imRepoPath").value = repoPath;
+        if (!$("imJsonPath").value.trim()) {
+          // json 路径 = 第四步上传目标目录 + commits_result.json（与上传位置一致）
+          const targetDir = $("upTargetDir").value.trim() || repoPath;
+          $("imJsonPath").value = targetDir.replace(/\/+$/, "") + "/commits_result.json";
+        }
+      }
+    }
+    $("toStep2Btn").onclick = () => goStep(2);
+    $("toStep3Btn").onclick = () => goStep(3);
+    $("toStep4Btn").onclick = () => goStep(4);
+    $("toStep5Btn").onclick = () => goStep(5);
+    $("backToStep1Btn").onclick = () => goStep(1);
+    $("backToStep2Btn").onclick = () => goStep(2);
+    $("backToStep3Btn").onclick = () => goStep(3);
+    $("backToStep4Btn").onclick = () => goStep(4);
+    document.querySelectorAll(".step").forEach(el => {
+      el.addEventListener("click", () => goStep(parseInt(el.dataset.step, 10)));
+    });
+
+    // ---------- 归档管理 ----------
+    let archiveDirs = [];  // 当前列出的子目录
+
+    // 本地目录变化时，自动同步归档的「要查看的目录」和「目标目录」
+    // 只要用户没手动改过归档输入框，就始终跟随「本地目录」
+    let baseDirTouched = false;
+    let targetTouched = false;
+    function syncArchiveDirs() {
+      const localDir = $("localDir").value.trim();
+      if (localDir) {
+        if (!baseDirTouched) $("archiveBaseDir").value = localDir;
+        if (!targetTouched) $("archiveTarget").value = localDir;
+      }
+    }
+    $("localDir").addEventListener("input", syncArchiveDirs);
+    $("archiveBaseDir").addEventListener("input", () => { baseDirTouched = true; });
+    $("archiveTarget").addEventListener("input", () => { targetTouched = true; });
+    syncArchiveDirs(); // 初始填充
+
+    $("listDirsBtn").onclick = async () => {
+      const baseDir = $("archiveBaseDir").value.trim();
+      if (!baseDir) { toast("请填写要查看的目录", false); return; }
+      const res = await fetch("/api/list_dirs", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ip: $("serverIp").value.trim(),
+          user: $("serverUser").value.trim() || "root",
+          port: $("serverPort").value.trim() || "22",
+          base_dir: baseDir
+        })
+      });
+      const data = await res.json();
+      if (!data.ok) { toast(data.error, false); return; }
+      archiveDirs = data.dirs;
+      renderArchiveDirs();
+      toast(`找到 ${archiveDirs.length} 个子目录`);
+    };
+
+    function renderArchiveDirs() {
+      const box = $("archiveDirList");
+      box.innerHTML = "";
+      if (!archiveDirs.length) {
+        box.innerHTML = '<div class="hint">没有子目录</div>';
+        return;
+      }
+      archiveDirs.forEach((d, i) => {
+        const div = document.createElement("div");
+        div.className = "rule-row";
+        div.innerHTML = `
+          <label class="switch" style="flex-shrink:0">
+            <input type="checkbox" class="archive-check" data-idx="${i}" />
+            <span class="track"></span>
+          </label>
+          <span class="mono" style="flex:1">${esc(d.name)}</span>
+          <span class="hint" style="margin:0">${esc(d.path)}</span>`;
+        box.appendChild(div);
+      });
+    }
+
+    async function doMoveDirs(removeGit) {
+      const target = $("archiveTarget").value.trim();
+      if (!target) { toast("请填写目标目录（A）", false); return; }
+      const sources = [...document.querySelectorAll(".archive-check:checked")]
+        .map(cb => archiveDirs[parseInt(cb.dataset.idx, 10)].path);
+      if (!sources.length) { toast("请先勾选要移动的目录", false); return; }
+      const confirmMsg = removeGit
+        ? `确认把 ${sources.length} 个目录移动到 ${target} 下，并删除这些目录下的 .git*？`
+        : `确认把 ${sources.length} 个目录移动到 ${target} 下？`;
+      if (!confirm(confirmMsg)) return;
+      const res = await fetch("/api/move_dirs", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ip: $("serverIp").value.trim(),
+          user: $("serverUser").value.trim() || "root",
+          port: $("serverPort").value.trim() || "22",
+          target,
+          sources,
+          remove_git: removeGit
+        })
+      });
+      const data = await res.json();
+      const box = $("archiveOutput");
+      box.classList.remove("hidden");
+      let out = `完成：成功 ${data.ok_count} / 共 ${data.total}\n\n`;
+      for (const r of data.results) {
+        out += r.ok ? `✅ ${r.src}\n   → ${r.dest}\n`
+                    : `❌ ${r.src}\n   → ${r.error || "失败"}\n`;
+      }
+      box.textContent = out;
+      // 自动把移动后的最终仓库路径填入「仓库路径」
+      const okDests = data.results.filter(r => r.ok && r.dest).map(r => r.dest);
+      if (okDests.length) {
+        $("expRepoPath").value = okDests[0];
+        $("archiveTarget").value = target;
+        targetTouched = true;
+      }
+      toast(`归档完成：成功 ${data.ok_count} 个`);
+      // 刷新列表
+      $("listDirsBtn").click();
+    }
+
+    $("moveDirsBtn").onclick = () => doMoveDirs(false);       // 移动，保留 .git
+    $("moveDirsDelGitBtn").onclick = () => doMoveDirs(true);  // 移动并删除 .git
+
+    // ---------- 第二步：提交开关 ----------
+    let commitDone = false;  // 是否已完成提交
+    $("commitEnabled").addEventListener("change", () => {
+      $("commitArea").classList.toggle("hidden", !$("commitEnabled").checked);
+      if (!$("commitEnabled").checked) commitDone = false;  // 关闭开关重置状态
+    });
+
+    // ---------- 第二步：导出 commits.json ----------
+    $("exportCommitsBtn").onclick = async () => {
+      // 如果开启了提交步骤但还没提交，阻止导出
+      if ($("commitEnabled").checked && !commitDone) {
+        toast("请先完成 git add + commit 提交，再导出", false);
+        return;
+      }
+      const ip = $("expIp").value.trim();
+      const user = $("expUser").value.trim() || "root";
+      const port = $("expPort").value.trim() || "22";
+      const repoPath = $("expRepoPath").value.trim();
+      if (!ip) { toast("请填写服务器 IP", false); return; }
+      if (!repoPath) { toast("请填写仓库路径", false); return; }
+      $("exportCommitsBtn").disabled = true;
+      $("exportCommitsBtn").textContent = "导出中...";
+      const box = $("exportOutput");
+      box.classList.remove("hidden");
+      box.textContent = "正在从服务器导出 commit 历史...\n";
+      try {
+        const res = await fetch("/api/export_commits", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ip, user, port, repo_path: repoPath })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          box.textContent = "导出失败：" + (data.error || "未知错误");
+          toast("导出失败", false);
+          return;
+        }
+        box.textContent = `✅ 导出成功：${data.total} 条 commit\n仓库：${data.repo_path}`;
+        applyLoadedRecords(data.records);
+        toast(`导出成功，已加载 ${data.total} 条记录`);
+        goStep(3);
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("导出请求失败", false);
+      } finally {
+        $("exportCommitsBtn").disabled = false;
+        $("exportCommitsBtn").textContent = "📤 导出 commits.json";
+      }
+    };
+
+    // ---------- 第二步：git add + commit ----------
+    $("gitCommitBtn").onclick = async () => {
+      const ip = $("expIp").value.trim();
+      const user = $("expUser").value.trim() || "root";
+      const port = $("expPort").value.trim() || "22";
+      const repoPath = $("expRepoPath").value.trim();
+      const message = $("commitMessage").value.trim() || "add files";
+      if (!ip) { toast("请填写服务器 IP", false); return; }
+      if (!repoPath) { toast("请填写仓库路径", false); return; }
+      $("gitCommitBtn").disabled = true;
+      $("gitCommitBtn").textContent = "提交中...";
+      const box = $("commitOutput");
+      box.classList.remove("hidden");
+      box.textContent = "正在执行 git add . && git commit...\n";
+      try {
+        const res = await fetch("/api/git_commit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ip, user, port, repo_path: repoPath, message })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          box.textContent = "提交失败：" + (data.error || "未知错误");
+          toast("提交失败", false);
+          return;
+        }
+        box.textContent = `✅ 提交成功\n仓库：${data.repo_path}\n\n${data.output}`;
+        commitDone = true;  // 标记已完成提交
+        toast("提交成功，现在可以导出了");
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("提交请求失败", false);
+      } finally {
+        $("gitCommitBtn").disabled = false;
+        $("gitCommitBtn").textContent = "💾 git add . && git commit";
+      }
+    };
+
+    // ---------- 批量 clone ----------
+    function addCloneRow(url = "", name = "", module = "", branch = "", commit = "") {
+      const div = document.createElement("div");
+      div.className = "rule-row";
+      div.innerHTML = `
+        <input type="text" class="clone-module" placeholder="模块名" value="${esc(module)}" style="max-width:120px" />
+        <input type="text" class="clone-url" placeholder="仓库地址/路径" value="${esc(url)}" />
+        <input type="text" class="clone-name" placeholder="目录名" value="${esc(name)}" style="max-width:150px" />
+        <input type="text" class="clone-branch" placeholder="分支" value="${esc(branch)}" style="max-width:150px" />
+        <input type="text" class="clone-commit" placeholder="commitId" value="${esc(commit)}" style="max-width:120px" />
+        <label class="switch" style="flex-shrink:0" title="只 clone 前 100 条记录">
+          <input type="checkbox" class="clone-shallow" />
+          <span class="track"></span>
+          <span style="font-size:12px">前100条</span>
+        </label>
+        <button class="btn danger clone-del">✕</button>`;
+      div.querySelector(".clone-del").onclick = () => div.remove();
+      $("cloneList").appendChild(div);
+    }
+    $("addCloneRow").onclick = () => addCloneRow();
+    addCloneRow(); // 默认一行
+
+    // ---------- Excel 导入 ----------
+    let excelData = null; // {sheets: [{name, rows}]}
+    $("excelPickBtn").onclick = () => $("excelInput").click();
+    $("excelInput").addEventListener("change", async e => {
+      if (!e.target.files.length) return;
+      const file = e.target.files[0];
+      $("excelFileName").textContent = file.name;
+      const fd = new FormData();
+      fd.append("file", file);
+      const res = await fetch("/api/parse_excel", { method: "POST", body: fd });
+      const data = await res.json();
+      if (!data.ok) { toast(data.error, false); return; }
+      excelData = data;
+      // 用第一个 sheet 的表头填充下拉框
+      const sheet = data.sheets[0];
+      const header = sheet.rows[0] || [];
+      fillSelect($("moduleCol"), header);
+      fillSelect($("urlCol"), header);
+      fillSelect($("nameCol"), header, true);
+      fillSelect($("branchCol"), header, true);
+      fillSelect($("commitCol"), header, true);
+      // 自动猜测列：模块名/仓库地址/目录名/分支/commit
+      autoGuessColumns(header);
+      $("excelConfig").classList.remove("hidden");
+      $("excelActions").classList.remove("hidden");
+      toast(`Excel 解析成功：${sheet.rows.length - 1} 行数据`);
+    });
+
+    function fillSelect(sel, header, withEmpty = false) {
+      sel.innerHTML = "";
+      if (withEmpty) {
+        const opt = document.createElement("option");
+        opt.value = ""; opt.textContent = "（不使用）";
+        sel.appendChild(opt);
+      }
+      header.forEach((h, i) => {
+        const opt = document.createElement("option");
+        opt.value = String(i);
+        opt.textContent = `${i + 1}. ${h || "(空列)"}`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function autoGuessColumns(header) {
+      const lower = header.map(h => h.toLowerCase());
+      const findIdx = keywords => {
+        for (const kw of keywords) {
+          const i = lower.findIndex(h => h.includes(kw));
+          if (i >= 0) return i;
+        }
+        return -1;
+      };
+      const moduleIdx = findIdx(["模块", "module"]);
+      const urlIdx = findIdx(["git", "仓库", "repo", "地址", "url", "http"]);
+      const nameIdx = findIdx(["项目", "project"]);
+      const branchIdx = findIdx(["分支", "branch"]);
+      const commitIdx = findIdx(["commit", "提交"]);
+      if (moduleIdx >= 0) $("moduleCol").value = String(moduleIdx);
+      if (urlIdx >= 0) $("urlCol").value = String(urlIdx);
+      if (nameIdx >= 0) $("nameCol").value = String(nameIdx);
+      if (branchIdx >= 0) $("branchCol").value = String(branchIdx);
+      if (commitIdx >= 0) $("commitCol").value = String(commitIdx);
+    }
+
+    // 从网页 URL 提取 git clone 地址，如
+    // https://code.infervision.com/feteam/public-service/fe-base-serve/-/tree/diagnostic-image-2.0
+    // → git@code.infervision.com:feteam/public-service/fe-base-serve.git
+    function extractGitUrl(url) {
+      url = url.trim();
+      const m = url.match(/^https?:\/\/([^\/]+)\/(.+?)(\/-\/|$)/);
+      if (!m) return url;
+      const host = m[1];
+      let path = m[2].replace(/\/+$/, "");
+      if (!path.endsWith(".git")) path += ".git";
+      return `git@${host}:${path}`;
+    }
+
+    // 按模块分组生成 clone 行
+    $("applyExcelBtn").onclick = () => {
+      if (!excelData) { toast("请先导入 Excel", false); return; }
+      const sheet = excelData.sheets[0];
+      const rows = sheet.rows.slice(1); // 去掉表头
+      const moduleIdx = parseInt($("moduleCol").value, 10);
+      const urlIdx = parseInt($("urlCol").value, 10);
+      const nameIdx = $("nameCol").value === "" ? -1 : parseInt($("nameCol").value, 10);
+      const branchIdx = $("branchCol").value === "" ? -1 : parseInt($("branchCol").value, 10);
+      const commitIdx = $("commitCol").value === "" ? -1 : parseInt($("commitCol").value, 10);
+
+      // 按模块分组
+      const groups = {};
+      for (const row of rows) {
+        const module = (row[moduleIdx] || "未分类").trim();
+        const rawUrl = (row[urlIdx] || "").trim();
+        if (!rawUrl) continue;
+        // 网页 URL 转 git clone 地址
+        const url = rawUrl.includes("://") ? extractGitUrl(rawUrl) : rawUrl;
+        const name = nameIdx >= 0 ? (row[nameIdx] || "").trim() : "";
+        const branch = branchIdx >= 0 ? (row[branchIdx] || "").trim() : "";
+        const commit = commitIdx >= 0 ? (row[commitIdx] || "").trim() : "";
+        if (!groups[module]) groups[module] = [];
+        groups[module].push({ url, name, branch, commit });
+      }
+
+      // 清空现有行，按模块生成
+      $("cloneList").innerHTML = "";
+      const moduleNames = Object.keys(groups);
+      if (!moduleNames.length) { toast("没有解析到有效仓库地址", false); return; }
+      for (const module of moduleNames) {
+        for (const repo of groups[module]) {
+          addCloneRow(repo.url, repo.name, module, repo.branch, repo.commit);
+        }
+      }
+      toast(`已按 ${moduleNames.length} 个模块生成 ${rows.length} 行`);
+    };
+
+    $("cloneBtn").onclick = async () => {
+      const repos = [...document.querySelectorAll("#cloneList .rule-row")].map(r => ({
+        url: r.querySelector(".clone-url").value.trim(),
+        name: r.querySelector(".clone-name").value.trim(),
+        module: r.querySelector(".clone-module").value.trim(),
+        branch: r.querySelector(".clone-branch").value.trim(),
+        commit: r.querySelector(".clone-commit").value.trim(),
+        shallow: r.querySelector(".clone-shallow").checked
+      })).filter(r => r.url);
+      if (!repos.length) { toast("请至少填写一个仓库地址", false); return; }
+      const server = {
+        ip: $("serverIp").value.trim(),
+        user: $("serverUser").value.trim() || "root",
+        port: $("serverPort").value.trim() || "22",
+        local_dir: $("localDir").value.trim(),
+        src_ssh_port: $("srcSshPort").value.trim(),
+        src_ssh_key: $("srcSshKey").value.trim()
+      };
+      if (!server.ip) { toast("请填写本地服务器 IP", false); return; }
+      if (!server.local_dir) { toast("请填写本地目录", false); return; }
+      $("cloneBtn").disabled = true;
+      $("cloneBtn").textContent = "Clone 中...";
+      const box = $("cloneOutput");
+      box.classList.remove("hidden");
+      box.textContent = "正在通过 SSH 在本地服务器上 clone...\n";
+      try {
+        const res = await fetch("/api/clone", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ repos, server })
+        });
+        const data = await res.json();
+        let out = `完成：成功 ${data.ok_count} / 共 ${data.total}\n`;
+        out += `目标：${server.user}@${server.ip}:${server.local_dir}\n\n`;
+        for (const r of data.results) {
+          if (r.ok) {
+            out += `✅ ${r.url}\n   → ${r.dir}\n`;
+            if (r.warning) out += `   ⚠ ${r.warning}\n`;
+          } else {
+            out += `❌ ${r.url}\n   → ${r.error || "失败"}\n`;
+          }
+        }
+        box.textContent = out;
+        // 自动把成功 clone 的仓库绝对路径填入「仓库路径」和「目标目录」
+        const okDirs = data.results.filter(r => r.ok && r.dir).map(r => r.dir);
+        if (okDirs.length) {
+          $("expRepoPath").value = okDirs[0];
+          $("archiveTarget").value = okDirs[0];
+          targetTouched = true;
+          baseDirTouched = true;
+          if (okDirs.length > 1) {
+            out += `\n⚠ 已 clone ${okDirs.length} 个仓库，已自动填入第一个：\n${okDirs[0]}\n如需其他仓库，请手动修改「仓库路径」。`;
+            box.textContent = out;
+          }
+        }
+        toast(`clone 完成：成功 ${data.ok_count} 个`);
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("clone 请求失败", false);
+      } finally {
+        $("cloneBtn").disabled = false;
+        $("cloneBtn").textContent = "🚀 批量 Clone";
+      }
+    };
+
+    function applyLoadedRecords(recs) {
+      records = recs;
+      original = JSON.parse(JSON.stringify(records));
+      if (records.length) {
+        const first = records[0].date, last = records[records.length - 1].date;
+        $("timeStart").value = toLocal(first);
+        $("timeEnd").value = toLocal(last);
+        const a = getAuthor(records[0]);
+        $("authorName").value = a.name || "";
+        $("authorEmail").value = a.email || "";
+      }
+      renderTable();
+    }
+
+    function getAuthor(rec) { return rec.author && typeof rec.author === "object" ? rec.author : rec; }
+    function toLocal(s) {
+      // 'YYYY-MM-DD HH:MM:SS+08:00' -> 'YYYY-MM-DDTHH:MM:SS'
+      const m = s.match(/^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})/);
+      return m ? m[1] + "T" + m[2] : "";
+    }
+
+    // ---------- 规则 UI ----------
+    function addReplacementRow(pattern = "", replacement = "", regex = false) {
+      const div = document.createElement("div");
+      div.className = "rule-row";
+      div.innerHTML = `
+        <input type="text" class="rep-pattern" placeholder="查找内容（支持正则）" value="${esc(pattern)}" />
+        <input type="text" class="rep-replacement" placeholder="替换为" value="${esc(replacement)}" />
+        <label class="switch" style="flex-shrink:0">
+          <input type="checkbox" class="rep-regex" ${regex ? "checked" : ""} />
+          <span class="track"></span><span style="font-size:12px">正则</span>
+        </label>
+        <button class="btn danger rep-del">✕</button>`;
+      div.querySelector(".rep-del").onclick = () => div.remove();
+      $("replacements").appendChild(div);
+    }
+    function addRemoveLineRow(pattern = "") {
+      const div = document.createElement("div");
+      div.className = "rule-row";
+      div.innerHTML = `
+        <input type="text" class="rm-pattern" placeholder="匹配该内容的行将被删除（正则）" value="${esc(pattern)}" />
+        <button class="btn danger rm-del">✕</button>`;
+      div.querySelector(".rm-del").onclick = () => div.remove();
+      $("removeLines").appendChild(div);
+    }
+
+    $("addReplacement").onclick = () => addReplacementRow();
+    $("addRemoveLine").onclick = () => addRemoveLineRow();
+
+    // TXZQ 清单开关联动
+    $("txzqEnabled").addEventListener("change", () => {
+      $("txzqArea").classList.toggle("hidden", !$("txzqEnabled").checked);
+    });
+
+    // 预置常用清洗规则
+    addReplacementRow("See merge request omni-deploy/releases!\\d+", "", true);
+    addReplacementRow("Merge branch '[^']*' into '[^']*'", "", true);
+    addReplacementRow("fix TH-\\d+", "", true);
+    addRemoveLineRow("See merge request");
+    addRemoveLineRow("Merge branch");
+
+    // ---------- 应用规则 ----------
+    $("applyBtn").onclick = async () => {
+      const replacements = [...document.querySelectorAll("#replacements .rule-row")].map(r => ({
+        pattern: r.querySelector(".rep-pattern").value,
+        replacement: r.querySelector(".rep-replacement").value,
+        regex: r.querySelector(".rep-regex").checked
+      }));
+      const removeLines = [...document.querySelectorAll("#removeLines .rule-row")].map(r =>
+        r.querySelector(".rm-pattern").value
+      );
+      const rules = {
+        time: {
+          enabled: $("timeEnabled").checked,
+          start: $("timeStart").value.replace("T", " "),
+          end: $("timeEnd").value.replace("T", " "),
+          tz: $("timeTz").value
+        },
+        author: {
+          enabled: $("authorEnabled").checked,
+          name: $("authorName").value,
+          email: $("authorEmail").value
+        },
+        message: {
+          enabled: $("msgEnabled").checked,
+          prefix: $("msgPrefix").value,
+          suffix: $("msgSuffix").value,
+          replacements,
+          remove_lines: removeLines
+        },
+        txzq: {
+          enabled: $("txzqEnabled").checked,
+          list: $("txzqList").value,
+          template: $("txzqTemplate").value,
+          max_diff_minutes: parseFloat($("txzqMaxDiff").value) || null
+        }
+      };
+      const res = await fetch("/api/apply", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ records, rules })
+      });
+      const data = await res.json();
+      if (!data.ok) { toast(data.error, false); return; }
+      records = data.records;
+      renderTable();
+      toast("规则已应用");
+    };
+
+    $("resetBtn").onclick = () => {
+      records = JSON.parse(JSON.stringify(original));
+      renderTable();
+      toast("已重置为原始数据");
+    };
+
+    // ---------- 表格渲染 ----------
+    function renderTable() {
+      const tbody = $("tableBody");
+      tbody.innerHTML = "";
+      let changed = 0;
+      records.forEach((rec, i) => {
+        const a = getAuthor(rec);
+        const orig = original[i];
+        const oa = getAuthor(orig);
+        const isChanged = rec.date !== orig.date || a.name !== oa.name ||
+                          a.email !== oa.email || rec.message !== orig.message;
+        if (isChanged) changed++;
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${i + 1}</td>
+          <td><span class="tag id">${rec.id.slice(0, 8)}</span></td>
+          <td><input class="mono cell-date" value="${esc(rec.date)}" /></td>
+          <td><input class="cell-name" value="${esc(a.name || "")}" /></td>
+          <td><input class="cell-email" value="${esc(a.email || "")}" /></td>
+          <td><textarea class="cell-msg" rows="3">${esc(rec.message || "")}</textarea></td>`;
+        if (isChanged) tr.style.background = "rgba(79,140,255,0.06)";
+        tbody.appendChild(tr);
+      });
+      $("totalCount").textContent = records.length;
+      $("changedCount").textContent = changed;
+    }
+
+    // 表格内编辑（事件委托）
+    $("tableBody").addEventListener("input", e => {
+      const tr = e.target.closest("tr");
+      const idx = [...tr.parentNode.children].indexOf(tr);
+      const rec = records[idx];
+      const a = getAuthor(rec);
+      if (e.target.classList.contains("cell-date")) rec.date = e.target.value;
+      else if (e.target.classList.contains("cell-name")) a.name = e.target.value;
+      else if (e.target.classList.contains("cell-email")) a.email = e.target.value;
+      else if (e.target.classList.contains("cell-msg")) rec.message = e.target.value;
+    });
+
+    // ---------- 视图切换 ----------
+    function recordsToText() {
+      return records.map(r => JSON.stringify(r)).join("\n");
+    }
+    function textToRecords(text) {
+      const out = [];
+      for (const line of text.split("\n")) {
+        const s = line.trim();
+        if (!s) continue;
+        try { out.push(JSON.parse(s)); }
+        catch (e) { /* 忽略无法解析的行 */ }
+      }
+      return out;
+    }
+    function switchView(mode) {
+      if (mode === "text") {
+        // 切到文本视图前，先把表格里正在编辑的内容同步到 records
+        $("textEditor").value = recordsToText();
+        $("tableView").classList.add("hidden");
+        $("textView").classList.remove("hidden");
+        $("viewTextBtn").classList.add("primary");
+        $("viewTableBtn").classList.remove("primary");
+      } else {
+        $("tableView").classList.remove("hidden");
+        $("textView").classList.add("hidden");
+        $("viewTableBtn").classList.add("primary");
+        $("viewTextBtn").classList.remove("primary");
+      }
+    }
+    $("viewTextBtn").onclick = () => switchView("text");
+    $("viewTableBtn").onclick = () => switchView("table");
+
+    // 应用文本修改：解析 textarea 内容，更新 records
+    $("applyTextBtn").onclick = () => {
+      const parsed = textToRecords($("textEditor").value);
+      if (!parsed.length) { toast("文本内容无法解析，请检查 JSON 格式", false); return; }
+      records = parsed;
+      renderTable();
+      toast(`已应用文本修改，共 ${records.length} 条记录`);
+    };
+
+    // ---------- 导出 ----------
+    $("exportBtn").onclick = async () => {
+      const res = await fetch("/api/export", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ records })
+      });
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "commits_result.json"; a.click();
+      URL.revokeObjectURL(url);
+      toast("已导出 commits_result.json");
+    };
+
+    // 第三步的「上传到服务器」按钮：直接跳到第 4 步
+    $("toStep4Btn2").onclick = () => goStep(4);
+
+    // ---------- 第四步：上传 commits_result.json 到服务器 ----------
+    $("uploadResultBtn").onclick = async () => {
+      const ip = $("upIp").value.trim();
+      const user = $("upUser").value.trim() || "root";
+      const port = $("upPort").value.trim() || "22";
+      const targetDir = $("upTargetDir").value.trim();
+      if (!ip) { toast("请填写服务器 IP", false); return; }
+      if (!targetDir) { toast("请填写目标目录", false); return; }
+      if (!records.length) { toast("没有可上传的数据，请先完成编辑", false); return; }
+      // 生成 commits_result.json 内容
+      const content = records.map(r => JSON.stringify(r)).join("\n");
+      $("uploadResultBtn").disabled = true;
+      $("uploadResultBtn").textContent = "上传中...";
+      const box = $("uploadOutput");
+      box.classList.remove("hidden");
+      box.textContent = "正在上传 commits_result.json 到服务器...\n";
+      try {
+        const res = await fetch("/api/upload_result", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ip, user, port, target_dir: targetDir, content })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          box.textContent = "上传失败：" + (data.error || "未知错误");
+          toast("上传失败", false);
+          return;
+        }
+        box.textContent = `✅ 上传成功\n服务器路径：${data.remote_path}`;
+        // 同步第五步的 JSON 文件路径为实际上传位置
+        if (data.remote_path) $("imJsonPath").value = data.remote_path;
+        toast("上传成功");
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("上传请求失败", false);
+      } finally {
+        $("uploadResultBtn").disabled = false;
+        $("uploadResultBtn").textContent = "📤 上传 commits_result.json";
+      }
+    };
+
+    // ---------- 第五步：导入到仓库 ----------
+    let importPollTimer = null;
+    $("importBtn").onclick = async () => {
+      const ip = $("imIp").value.trim();
+      const user = $("imUser").value.trim() || "root";
+      const port = $("imPort").value.trim() || "22";
+      const repoPath = $("imRepoPath").value.trim();
+      const jsonPath = $("imJsonPath").value.trim();
+      if (!ip) { toast("请填写服务器 IP", false); return; }
+      if (!repoPath) { toast("请填写仓库路径", false); return; }
+      if (!jsonPath) { toast("请填写 JSON 文件路径", false); return; }
+      if (!confirm("导入会重写仓库历史，确认已备份仓库？")) return;
+      $("importBtn").disabled = true;
+      $("importBtn").textContent = "导入中...";
+      const box = $("importOutput");
+      box.classList.remove("hidden");
+      box.textContent = "正在服务器上执行 docker 导入命令...\n";
+      try {
+        const res = await fetch("/api/import_commits", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ip, user, port, repo_path: repoPath, json_file: jsonPath })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          box.textContent = "导入启动失败：" + (data.error || "未知错误");
+          toast("导入启动失败", false);
+          $("importBtn").disabled = false;
+          $("importBtn").textContent = "⚠ 执行导入（重写仓库历史）";
+          return;
+        }
+        // 启动轮询，实时显示日志
+        const taskId = data.task_id;
+        box.textContent = "导入已启动，正在实时获取日志...\n";
+        importPollTimer = setInterval(async () => {
+          try {
+            const r2 = await fetch("/api/import_log", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ task_id: taskId })
+            });
+            const d2 = await r2.json();
+            if (!d2.ok) return;
+            box.textContent = d2.log || "(暂无日志)";
+            if (d2.status === "done") {
+              clearInterval(importPollTimer);
+              box.textContent = `✅ 导入完成\n\n${d2.log}`;
+              toast("导入完成");
+              $("importBtn").disabled = false;
+              $("importBtn").textContent = "⚠ 执行导入（重写仓库历史）";
+            } else if (d2.status === "failed") {
+              clearInterval(importPollTimer);
+              box.textContent = `❌ 导入失败\n\n${d2.error || d2.log}`;
+              toast("导入失败", false);
+              $("importBtn").disabled = false;
+              $("importBtn").textContent = "⚠ 执行导入（重写仓库历史）";
+            }
+          } catch (e) {
+            // 轮询失败忽略，继续
+          }
+        }, 2000);
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("导入请求失败", false);
+        $("importBtn").disabled = false;
+        $("importBtn").textContent = "⚠ 执行导入（重写仓库历史）";
+      }
+    };
+
+    // ---------- 第五步：Push 到新仓库 ----------
+    async function doGitPush(action, btn, label) {
+      const ip = $("imIp").value.trim();
+      const user = $("imUser").value.trim() || "root";
+      const port = $("imPort").value.trim() || "22";
+      const repoPath = $("imRepoPath").value.trim();
+      const remoteUrl = $("pushRemoteUrl").value.trim();
+      const branch = $("pushBranch").value.trim() || "dev";
+      const httpUser = $("pushHttpUser").value.trim();
+      const httpPass = $("pushHttpPass").value;
+      if (!ip) { toast("请填写服务器 IP", false); return; }
+      if (!repoPath) { toast("请填写仓库路径", false); return; }
+      if (action === "add" && !remoteUrl) { toast("请填写新远程仓库地址", false); return; }
+      if (action === "push" && !confirm(`确认强制推送分支 ${branch} 到新 origin？`)) return;
+      btn.disabled = true;
+      const oldText = btn.textContent;
+      btn.textContent = "执行中...";
+      const box = $("pushOutput");
+      box.classList.remove("hidden");
+      box.textContent = `正在执行 ${label}...\n`;
+      try {
+        const res = await fetch("/api/git_push", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ip, user, port, repo_path: repoPath, action, remote_url: remoteUrl, branch, http_user: httpUser, http_pass: httpPass })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          box.textContent = `${label} 失败：\n${data.output || data.error || "未知错误"}`;
+          toast(`${label} 失败`, false);
+          return;
+        }
+        box.textContent = `✅ ${label} 成功\n\n${data.output}`;
+        toast(`${label} 成功`);
+      } catch (e) {
+        box.textContent = "请求失败：" + e;
+        toast("请求失败", false);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldText;
+      }
+    }
+
+    $("pushAddBtn").onclick = () => doGitPush("add", $("pushAddBtn"), "添加新 origin");
+    $("pushRemoveBtn").onclick = () => doGitPush("remove", $("pushRemoveBtn"), "删除 origin");
+    $("pushBranchesBtn").onclick = () => doGitPush("branches", $("pushBranchesBtn"), "查看分支");
+    $("pushLsBtn").onclick = () => doGitPush("ls", $("pushLsBtn"), "验证连接 ls-remote");
+    $("pushForceBtn").onclick = () => doGitPush("push", $("pushForceBtn"), "强制推送");
+  </script>
+</body>
+</html>
